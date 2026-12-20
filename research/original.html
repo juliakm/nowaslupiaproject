@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Happened to the Jews of Nowa Slupia?</title>
+<meta name="claude:search" content="A restored family history website about a 2003 trip to a village in Poland searching for traces of its Jewish community. Readers scroll through the story with photos, a video and recorded family reflections. Quiet photo-essay layout with light and dark themes, converted from an old Flash site.">
+<meta name="description" content="In 2003, the Kulla-Mader family traveled to Nowa Slupia, Poland, looking for their family and evidence of Jewish life in the town.">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('ns-theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') {
+      t = document.documentElement.getAttribute('data-theme');
+      if (t !== 'light' && t !== 'dark') t = (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #141210;
+    --panel: #1d1a17;
+    --text: #e9e4dc;
+    --muted: #a99f92;
+    --accent: #c9a45c;
+    --line: #3a342d;
+    --navbg: rgba(20, 18, 16, 0.94);
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f4ee;
+    --panel: #ece6dc;
+    --text: #221e1a;
+    --muted: #665d52;
+    --accent: #87642a;
+    --line: #d9d0c3;
+    --navbg: rgba(247, 244, 238, 0.94);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--serif);
+    font-size: 1.125rem;
+    line-height: 1.65;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  /* Navigation */
+  .nav {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--navbg);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav .bar { max-width: 46rem; margin: 0 auto; padding: 0 0.5rem 0 1rem; display: flex; align-items: center; gap: 0.5rem; }
+  .nav ul {
+    list-style: none; margin: 0; padding: 0; flex: 1;
+    display: flex; justify-content: space-between; gap: 0.75rem; overflow-x: auto;
+  }
+  @media (min-width: 560px) { .nav ul { justify-content: flex-start; gap: 1.75rem; } }
+  .nav a {
+    display: block; padding: 0.9rem 0;
+    font-family: var(--sans); font-size: clamp(0.68rem, 2.9vw, 0.85rem); letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--muted); text-decoration: none; white-space: nowrap;
+  }
+  .nav a:hover { color: var(--text); }
+  .theme-toggle {
+    flex: none; width: 44px; height: 44px; display: grid; place-items: center;
+    background: none; border: 0; border-radius: 50%; color: var(--muted); cursor: pointer;
+  }
+  .theme-toggle:hover { color: var(--text); background: var(--panel); }
+  .theme-toggle svg { width: 20px; height: 20px; }
+  .theme-toggle .sun { display: none; }
+  :root[data-theme="light"] .theme-toggle .sun { display: block; }
+  :root[data-theme="light"] .theme-toggle .moon { display: none; }
+  .lightbox { color: #e9e4dc; }
+
+  /* Layout */
+  main { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem 4rem; }
+  header.hero { text-align: center; padding: 2.5rem 0 1rem; }
+  header.hero img { width: 100%; height: auto; border-radius: 4px; display: block; }
+  h1 {
+    font-weight: normal; font-size: clamp(1.9rem, 6vw, 2.8rem); line-height: 1.15;
+    margin: 1.75rem 0 0.5rem;
+  }
+  .lede { font-size: 1.2rem; color: var(--text); text-align: left; }
+  section { padding-top: 2.5rem; }
+  h2 {
+    font-family: var(--sans); font-weight: 600; font-size: 0.85rem;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent);
+    border-top: 1px solid var(--line); padding-top: 2rem; margin: 0 0 0.5rem;
+  }
+  h3 { font-weight: normal; font-size: 1.6rem; line-height: 1.25; margin: 2.25rem 0 0.75rem; }
+  p { margin: 0 0 1.1rem; }
+
+  /* Figures */
+  figure { margin: 1.75rem 0; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 4px; background: var(--panel); }
+  figcaption { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
+  .pair { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.75rem 0; }
+  .pair figure { margin: 0; }
+  @media (min-width: 560px) {
+    .pair { grid-template-columns: 1fr 1fr; }
+    figure.narrow { max-width: 70%; margin-left: auto; margin-right: auto; }
+  }
+  .zoom { cursor: zoom-in; }
+
+  /* Media */
+  video { width: 100%; height: auto; display: block; border-radius: 4px; background: #000; }
+  .voices { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin: 1.5rem 0; }
+  @media (min-width: 560px) { .wave { gap: 2px; } }
+  .voice {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 1rem;
+  }
+  .voice-head { display: flex; align-items: center; gap: 0.85rem; margin-bottom: 0.75rem; }
+  .voice-head img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; }
+  .voice-name { font-size: 1.2rem; line-height: 1.2; }
+  .voice-time { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .wave {
+    position: relative; height: 56px; display: flex; align-items: center; gap: 1px;
+    cursor: pointer; touch-action: none; border-radius: 4px; margin-bottom: 0.6rem;
+  }
+  .wave span { flex: 1 1 0; min-width: 0; background: var(--line); border-radius: 1px; }
+  .wave span.on { background: var(--accent); }
+  .controls { display: flex; align-items: center; gap: 0.35rem; font-family: var(--sans); }
+  .controls button {
+    min-width: 44px; height: 44px; padding: 0 0.6rem; border-radius: 22px;
+    border: 1px solid var(--line); background: transparent; color: var(--text);
+    font: inherit; font-size: 0.85rem; cursor: pointer; display: grid; place-items: center;
+  }
+  .controls button:hover { border-color: var(--muted); }
+  .controls .play { background: var(--accent); border-color: var(--accent); color: var(--bg); width: 52px; height: 52px; border-radius: 50%; padding: 0; }
+  .controls .play svg { width: 22px; height: 22px; }
+  .controls .play .i-pause { display: none; }
+  .voice.playing .play .i-play { display: none; }
+  .voice.playing .play .i-pause { display: block; }
+  .controls .spacer { flex: 1; }
+  .voice audio { display: none; }
+
+  /* Links */
+  .links dt { font-size: 1.2rem; margin-top: 1.25rem; }
+  .links dd { margin: 0.25rem 0 0; color: var(--text); }
+  .links dd a { font-family: var(--sans); font-size: 0.9rem; word-break: break-all; }
+
+  footer {
+    max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 3rem;
+    border-top: 1px solid var(--line);
+    font-family: var(--sans); font-size: 0.85rem; color: var(--muted);
+  }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed; inset: 0; z-index: 50; display: none;
+    background: rgba(0,0,0,0.92); padding: 1rem;
+    align-items: center; justify-content: center; flex-direction: column;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { width: min(100%, 720px); max-height: 85vh; object-fit: contain; }
+  .lightbox p { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); margin: 0.75rem 0 0; text-align: center; }
+  .lightbox button {
+    position: absolute; top: 0.5rem; right: 0.75rem;
+    background: none; border: 0; color: var(--text); font-size: 2rem; cursor: pointer; padding: 0.5rem;
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Sections">
+ <div class="bar">
+  <ul>
+    <li><a href="#top">Home</a></li>
+    <li><a href="#story">Story</a></li>
+    <li><a href="#voices">Our stories</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#links">Links</a></li>
+  </ul>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+ </div>
+</nav>
+
+<main id="top">
+  <header class="hero">
+    <img src="img/home-prayer-photo.jpg" alt="The family photo David Fruchtman carried in his prayer book" width="800" height="492">
+    <h1>What Happened to the Jews of Nowa Slupia?</h1>
+    <p class="lede">In 2003, my brother, parents, and I went to Nowa Slupia, Poland looking for our family and evidence of Jewish life in the town. Although my great-grandfather, David Fructman, left Nowa Slupia in 1913, his family lived for at least 100 years in this town. We arrived in Nowa Slupia armed with a photo that David had kept in his prayer book and the only words that David ever spoke of his life in Poland, &ldquo;Good Riddance.&rdquo;</p>
+  </header>
+
+  <section id="story" aria-labelledby="story-h">
+    <h2 id="story-h">Story</h2>
+
+    <h3>Before we left</h3>
+    <p>Traditionally, Jews researching their genealogy can look in Yizkor books for accounts of what happened to their town and relatives during the Holocaust. Yizkor books are accounts of Jewish life in Eastern and Central Europe towns published by groups of former residents, often Holocaust survivors who have found each other in Israel or America. Unfortunately, no survivors have written about Nowa Slupia. As a result, my dad, Norman, had to use other means to research Nowa Slupia.</p>
+    <p>Before we left, he had already obtained the birth certificate of his maternal grandfather, David Fruchtman. From the birth certificate, he found out that David was born in Nowa Slupia on January 26, 1869. Norman also brought with him a photo of a family in Nowa Slupia that David, an Orthodox Jew, had carried with him in his prayer book each day.</p>
+    <figure class="narrow">
+      <img class="zoom" src="img/prayer.jpg" alt="Photo of a family in Nowa Slupia that David kept in his prayer book" width="336" height="364" loading="lazy">
+      <figcaption>The photo David carried in his prayer book.</figcaption>
+    </figure>
+    <p>From the Ellis Island passenger records, Norman also discovered that, at age 44, David departed on the &ldquo;Amerika&rdquo; from Hamburg, Germany in route to Toronto, Canada via Ellis Island. He arrived at Ellis Island December 20, 1913. David&rsquo;s residence on his passenger records was written as &ldquo;Slupia, Russia&rdquo; (in 1913 Nowa Slupia was part of Russia).</p>
+    <figure class="narrow">
+      <img class="zoom" src="img/ellis.jpg" alt="Ellis Island passenger manifest listing David" width="343" height="364" loading="lazy">
+      <figcaption>Ellis Island passenger record.</figcaption>
+    </figure>
+    <p>On a side note, one of the unique challenges of searching for information on the Fruchtman family is that the name changes depending on the historical document. For instance, David Fruchtman is also known as David Fruchtmann and David Frochtman.</p>
+
+    <h3>Kielce and Opatow</h3>
+    <p>It would have been very difficult to find Nowa Slupia and communicate with anyone without the help of our guide, Joanna. Joanna is a graduate student in Krakow focusing on Jewish Studies. She recently discovered that she was part-Jewish and is now a practicing Orthodox Jew.</p>
+    <figure class="narrow">
+      <img class="zoom" src="img/guide.jpg" alt="Joanna, the family's guide" width="336" height="364" loading="lazy">
+      <figcaption>Joanna, our guide.</figcaption>
+    </figure>
+    <p>Joanna first led us to Kielce, the county seat. The Hall of Records in Kielce is inside of a former synogogue. At the Kielce Hall of Records, we found David&rsquo;s parents&rsquo; marriage certificate: this document stated that David&rsquo;s parents, Israel Frochtman (born 1843 in Nowa Slupia) and Sosia (Mandel) Frochtman (born in 1845 to Majer &amp; Prywa Mandel of nearby Lagow), were married on July 6, 1864 in Opatow.</p>
+    <figure class="narrow">
+      <img class="zoom" src="img/records.jpg" alt="The Kielce Hall of Records, a former synagogue" width="336" height="364" loading="lazy">
+      <figcaption>The Hall of Records in Kielce.</figcaption>
+    </figure>
+    <p>Later, we went to Opatow. Opatow is the closest major town to Nowa Slupia. In Opatow, we also found a small, unkept memorial to the Jews of the city who died in the Holocaust in a park that used to be the Jewish cemetery. The park consisted of about twenty-five acres of forested area, with a school built in the center. At the back of the park, near where a handful of teenagers were drinking alcohol and smoking marijuana, we found the only evidence of Jewish life in Opatow: flat on their back, facing skyward, nine concrete slabs embedded with partial Hebrew gravestones arranged in the shape of a menorah. There was no other evidence that the park had been a cemetery, although there was a peculiar broken concrete sculptor that included a Star of David near the park&rsquo;s entrance.</p>
+    <figure class="narrow">
+      <img class="zoom" src="img/opatow.jpg" alt="Concrete slabs with Hebrew gravestone fragments in Opatow" width="336" height="352" loading="lazy">
+      <figcaption>The memorial in Opatow.</figcaption>
+    </figure>
+
+    <h3>Arriving in Nowa Slupia</h3>
+    <p>We first realized that we were in Nowa Slupia when we passed the town sign. Our first destination was the town&rsquo;s Tourism office. Outside the tourism office, we found a map of the nearby national forest. Since the primary duty of the Nowa Slupia tourism office is to direct visitors to the forest, the operator was a bit taken aback by our questions about the long-lost Jews of Nowa Slupia.</p>
+    <div class="pair">
+      <figure><img class="zoom" src="img/sign.jpg" alt="The Nowa Slupia town sign" width="336" height="364" loading="lazy"><figcaption>The town sign.</figcaption></figure>
+      <figure><img class="zoom" src="img/map.jpg" alt="Map of the Gmina Nowa Slupia and national forest" width="336" height="364" loading="lazy"><figcaption>Map outside the tourism office.</figcaption></figure>
+    </div>
+    <p>However, after our translator explained the situation, he immediately sought to help us and called a woman who he said would recall the Jews. She agreed to meet with us. He closed the tourist office and walked us the approximate one-quarter mile to her home located on a dirt road across a creek behind the town center. We soon met Michalina Rybczynska, the oldest woman in the village, and her family.</p>
+    <div class="pair">
+      <figure><img class="zoom" src="img/road.jpg" alt="Dirt road to Michalina's home" width="336" height="364" loading="lazy"><figcaption>The road to Michalina&rsquo;s home.</figcaption></figure>
+      <figure><img class="zoom" src="img/michalina.jpg" alt="Michalina Rybczynska" width="336" height="364" loading="lazy"><figcaption>Michalina Rybczynska.</figcaption></figure>
+    </div>
+    <figure>
+      <video controls preload="none" playsinline poster="img/joanna-poster.jpg">
+        <source src="media/joanna.mp4" type="video/mp4">
+        Your browser can&rsquo;t play this video. <a href="media/joanna.mp4">Download it</a> instead.
+      </video>
+      <figcaption>Video: Joanna at Michalina&rsquo;s home.</figcaption>
+    </figure>
+
+    <h3>Michalina&rsquo;s tour</h3>
+    <p>Later, Michalina&rsquo;s son offered to put Michalina into our car and have her point out the locations where once there was Jewish establishments, including the cemetery. Michalina showed us the center of the town, where Jews once worked.</p>
+    <p>She said that Jews worked at the fruit market, butcher, tailor, the bakery, and cafe. At the cemetery she would not get out of our car &ldquo;because she didn&rsquo;t want to cause trouble for her family.&rdquo;</p>
+    <div class="pair">
+      <figure><img class="zoom" src="img/town-1.jpg" alt="Town center" width="336" height="364" loading="lazy"><figcaption>The town center.</figcaption></figure>
+      <figure><img class="zoom" src="img/town-2.jpg" alt="Shops in the town center" width="336" height="364" loading="lazy"><figcaption>Where Jews once worked.</figcaption></figure>
+    </div>
+    <p>The former Jewish cemetery, our last stop with Michalina, was now a fire station with a field adjacent. There were no gravestones. There was no memorial plaque. There was no evidence that this land was the resting place of anyone.</p>
+    <div class="pair">
+      <figure><img class="zoom" src="img/cemetery-1.jpg" alt="Fire station on the site of the former Jewish cemetery" width="336" height="364" loading="lazy"><figcaption>The fire station.</figcaption></figure>
+      <figure><img class="zoom" src="img/cemetery-2.jpg" alt="Empty field beside the fire station" width="336" height="364" loading="lazy"><figcaption>The adjacent field.</figcaption></figure>
+    </div>
+
+    <h3>Leaving</h3>
+    <p>We never found out what exactly happened to the Jews of Nowa Slupia. Holocaust records show that Treblinka Concentration Camp took in people from Nowa Slupia at the same time that Michalina indicated the town&rsquo;s Jews disappeared. As a result, we left believing that the majority of Nowa Slupian Jews died in the Holocaust. However, no one in Nowa Slupia could confirm this. It is as if Jews never lived in the town.</p>
+    <p>All of us who went to Nowa Slupia left with different impressions. My dad left thinking that he did not have the resolution he had hoped to find. My mom saw it as an adventure that we would always remember. She believes that understanding one&rsquo;s historical roots is essential to understanding our current belief systems and philosophical underpinnings. Hans and I were left depressed and questioning why no one ever looked for the Jews of Nowa Slupia after the war.</p>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-h">
+    <h2 id="voices-h">Our stories</h2>
+    <p>Listen to the audio to hear our stories.</p>
+    <div class="voices">
+      <div class="voice" data-dur="115.0">
+        <div class="voice-head">
+          <img src="img/dad.jpg" alt="" width="75" height="75">
+          <div><div class="voice-name">Norman (Dad)</div><div class="voice-time"><span class="cur">0:00</span> / 1:55</div></div>
+        </div>
+        <div class="wave" role="slider" tabindex="0" aria-label="Seek in Norman (Dad) recording" aria-valuemin="0" aria-valuemax="115" aria-valuenow="0"><span style="height:83%"></span><span style="height:56%"></span><span style="height:70%"></span><span style="height:28%"></span><span style="height:33%"></span><span style="height:66%"></span><span style="height:26%"></span><span style="height:64%"></span><span style="height:49%"></span><span style="height:34%"></span><span style="height:53%"></span><span style="height:79%"></span><span style="height:41%"></span><span style="height:67%"></span><span style="height:10%"></span><span style="height:8%"></span><span style="height:41%"></span><span style="height:48%"></span><span style="height:75%"></span><span style="height:61%"></span><span style="height:65%"></span><span style="height:71%"></span><span style="height:75%"></span><span style="height:38%"></span><span style="height:35%"></span><span style="height:84%"></span><span style="height:48%"></span><span style="height:68%"></span><span style="height:86%"></span><span style="height:55%"></span><span style="height:46%"></span><span style="height:69%"></span><span style="height:57%"></span><span style="height:76%"></span><span style="height:15%"></span><span style="height:35%"></span><span style="height:66%"></span><span style="height:65%"></span><span style="height:32%"></span><span style="height:47%"></span><span style="height:56%"></span><span style="height:60%"></span><span style="height:55%"></span><span style="height:34%"></span><span style="height:43%"></span><span style="height:72%"></span><span style="height:44%"></span><span style="height:76%"></span><span style="height:50%"></span><span style="height:51%"></span><span style="height:56%"></span><span style="height:78%"></span><span style="height:82%"></span><span style="height:51%"></span><span style="height:30%"></span><span style="height:52%"></span><span style="height:87%"></span><span style="height:78%"></span><span style="height:95%"></span><span style="height:8%"></span><span style="height:79%"></span><span style="height:65%"></span><span style="height:57%"></span><span style="height:99%"></span><span style="height:43%"></span><span style="height:70%"></span><span style="height:71%"></span><span style="height:36%"></span><span style="height:35%"></span><span style="height:13%"></span><span style="height:59%"></span><span style="height:100%"></span><span style="height:78%"></span><span style="height:61%"></span><span style="height:46%"></span><span style="height:69%"></span><span style="height:30%"></span><span style="height:61%"></span><span style="height:95%"></span><span style="height:28%"></span><span style="height:82%"></span><span style="height:42%"></span><span style="height:59%"></span><span style="height:70%"></span><span style="height:54%"></span><span style="height:77%"></span><span style="height:91%"></span><span style="height:43%"></span><span style="height:46%"></span><span style="height:45%"></span><span style="height:52%"></span><span style="height:68%"></span><span style="height:50%"></span><span style="height:73%"></span><span style="height:53%"></span><span style="height:56%"></span><span style="height:39%"></span><span style="height:15%"></span><span style="height:85%"></span><span style="height:68%"></span><span style="height:60%"></span><span style="height:52%"></span><span style="height:32%"></span><span style="height:70%"></span><span style="height:54%"></span><span style="height:76%"></span><span style="height:71%"></span><span style="height:65%"></span><span style="height:67%"></span><span style="height:82%"></span><span style="height:39%"></span><span style="height:95%"></span><span style="height:82%"></span><span style="height:31%"></span><span style="height:54%"></span><span style="height:42%"></span><span style="height:19%"></span><span style="height:77%"></span><span style="height:68%"></span><span style="height:15%"></span></div>
+        <div class="controls">
+          <button type="button" class="back" aria-label="Back 10 seconds">&minus;10</button>
+          <button type="button" class="play" aria-label="Play Norman (Dad)">
+            <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+          </button>
+          <button type="button" class="fwd" aria-label="Forward 10 seconds">+10</button>
+          <span class="spacer"></span>
+          <button type="button" class="speed" aria-label="Playback speed">1&times;</button>
+        </div>
+        <audio preload="metadata" src="media/dad.mp3"></audio>
+      </div>
+      <div class="voice" data-dur="100.0">
+        <div class="voice-head">
+          <img src="img/mom.jpg" alt="" width="75" height="75">
+          <div><div class="voice-name">Kathy (Mom)</div><div class="voice-time"><span class="cur">0:00</span> / 1:40</div></div>
+        </div>
+        <div class="wave" role="slider" tabindex="0" aria-label="Seek in Kathy (Mom) recording" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span style="height:7%"></span><span style="height:68%"></span><span style="height:82%"></span><span style="height:79%"></span><span style="height:51%"></span><span style="height:63%"></span><span style="height:71%"></span><span style="height:63%"></span><span style="height:79%"></span><span style="height:67%"></span><span style="height:80%"></span><span style="height:66%"></span><span style="height:47%"></span><span style="height:72%"></span><span style="height:63%"></span><span style="height:76%"></span><span style="height:46%"></span><span style="height:70%"></span><span style="height:25%"></span><span style="height:56%"></span><span style="height:53%"></span><span style="height:78%"></span><span style="height:37%"></span><span style="height:46%"></span><span style="height:57%"></span><span style="height:62%"></span><span style="height:42%"></span><span style="height:84%"></span><span style="height:67%"></span><span style="height:71%"></span><span style="height:93%"></span><span style="height:86%"></span><span style="height:30%"></span><span style="height:49%"></span><span style="height:22%"></span><span style="height:78%"></span><span style="height:8%"></span><span style="height:39%"></span><span style="height:62%"></span><span style="height:79%"></span><span style="height:69%"></span><span style="height:75%"></span><span style="height:34%"></span><span style="height:60%"></span><span style="height:33%"></span><span style="height:84%"></span><span style="height:54%"></span><span style="height:54%"></span><span style="height:49%"></span><span style="height:65%"></span><span style="height:12%"></span><span style="height:75%"></span><span style="height:12%"></span><span style="height:67%"></span><span style="height:79%"></span><span style="height:62%"></span><span style="height:73%"></span><span style="height:28%"></span><span style="height:100%"></span><span style="height:78%"></span><span style="height:34%"></span><span style="height:77%"></span><span style="height:47%"></span><span style="height:64%"></span><span style="height:43%"></span><span style="height:69%"></span><span style="height:81%"></span><span style="height:32%"></span><span style="height:20%"></span><span style="height:60%"></span><span style="height:53%"></span><span style="height:12%"></span><span style="height:43%"></span><span style="height:48%"></span><span style="height:56%"></span><span style="height:59%"></span><span style="height:70%"></span><span style="height:80%"></span><span style="height:47%"></span><span style="height:61%"></span><span style="height:20%"></span><span style="height:61%"></span><span style="height:81%"></span><span style="height:55%"></span><span style="height:86%"></span><span style="height:49%"></span><span style="height:28%"></span><span style="height:52%"></span><span style="height:60%"></span><span style="height:87%"></span><span style="height:38%"></span><span style="height:70%"></span><span style="height:50%"></span><span style="height:36%"></span><span style="height:33%"></span><span style="height:54%"></span><span style="height:60%"></span><span style="height:57%"></span><span style="height:10%"></span><span style="height:8%"></span><span style="height:21%"></span><span style="height:21%"></span><span style="height:47%"></span><span style="height:53%"></span><span style="height:69%"></span><span style="height:64%"></span><span style="height:39%"></span><span style="height:44%"></span><span style="height:31%"></span><span style="height:64%"></span><span style="height:25%"></span><span style="height:57%"></span><span style="height:34%"></span><span style="height:39%"></span><span style="height:45%"></span><span style="height:42%"></span><span style="height:8%"></span><span style="height:8%"></span><span style="height:6%"></span><span style="height:6%"></span></div>
+        <div class="controls">
+          <button type="button" class="back" aria-label="Back 10 seconds">&minus;10</button>
+          <button type="button" class="play" aria-label="Play Kathy (Mom)">
+            <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+          </button>
+          <button type="button" class="fwd" aria-label="Forward 10 seconds">+10</button>
+          <span class="spacer"></span>
+          <button type="button" class="speed" aria-label="Playback speed">1&times;</button>
+        </div>
+        <audio preload="metadata" src="media/mom.mp3"></audio>
+      </div>
+      <div class="voice" data-dur="116.1">
+        <div class="voice-head">
+          <img src="img/julia.jpg" alt="" width="75" height="75">
+          <div><div class="voice-name">Julia</div><div class="voice-time"><span class="cur">0:00</span> / 1:56</div></div>
+        </div>
+        <div class="wave" role="slider" tabindex="0" aria-label="Seek in Julia recording" aria-valuemin="0" aria-valuemax="116" aria-valuenow="0"><span style="height:67%"></span><span style="height:63%"></span><span style="height:75%"></span><span style="height:45%"></span><span style="height:92%"></span><span style="height:66%"></span><span style="height:83%"></span><span style="height:51%"></span><span style="height:41%"></span><span style="height:11%"></span><span style="height:93%"></span><span style="height:73%"></span><span style="height:84%"></span><span style="height:70%"></span><span style="height:56%"></span><span style="height:85%"></span><span style="height:83%"></span><span style="height:65%"></span><span style="height:87%"></span><span style="height:56%"></span><span style="height:53%"></span><span style="height:35%"></span><span style="height:89%"></span><span style="height:69%"></span><span style="height:65%"></span><span style="height:76%"></span><span style="height:47%"></span><span style="height:76%"></span><span style="height:37%"></span><span style="height:33%"></span><span style="height:84%"></span><span style="height:83%"></span><span style="height:71%"></span><span style="height:74%"></span><span style="height:75%"></span><span style="height:83%"></span><span style="height:83%"></span><span style="height:66%"></span><span style="height:88%"></span><span style="height:74%"></span><span style="height:77%"></span><span style="height:100%"></span><span style="height:67%"></span><span style="height:6%"></span><span style="height:67%"></span><span style="height:86%"></span><span style="height:44%"></span><span style="height:68%"></span><span style="height:80%"></span><span style="height:97%"></span><span style="height:79%"></span><span style="height:96%"></span><span style="height:83%"></span><span style="height:71%"></span><span style="height:64%"></span><span style="height:80%"></span><span style="height:70%"></span><span style="height:79%"></span><span style="height:86%"></span><span style="height:32%"></span><span style="height:49%"></span><span style="height:88%"></span><span style="height:47%"></span><span style="height:80%"></span><span style="height:75%"></span><span style="height:76%"></span><span style="height:74%"></span><span style="height:94%"></span><span style="height:77%"></span><span style="height:82%"></span><span style="height:92%"></span><span style="height:68%"></span><span style="height:79%"></span><span style="height:57%"></span><span style="height:57%"></span><span style="height:93%"></span><span style="height:69%"></span><span style="height:81%"></span><span style="height:69%"></span><span style="height:67%"></span><span style="height:85%"></span><span style="height:69%"></span><span style="height:80%"></span><span style="height:56%"></span><span style="height:34%"></span><span style="height:61%"></span><span style="height:84%"></span><span style="height:56%"></span><span style="height:51%"></span><span style="height:70%"></span><span style="height:26%"></span><span style="height:53%"></span><span style="height:81%"></span><span style="height:57%"></span><span style="height:63%"></span><span style="height:52%"></span><span style="height:7%"></span><span style="height:82%"></span><span style="height:66%"></span><span style="height:57%"></span><span style="height:49%"></span><span style="height:64%"></span><span style="height:62%"></span><span style="height:83%"></span><span style="height:67%"></span><span style="height:81%"></span><span style="height:60%"></span><span style="height:63%"></span><span style="height:83%"></span><span style="height:75%"></span><span style="height:60%"></span><span style="height:42%"></span><span style="height:52%"></span><span style="height:87%"></span><span style="height:35%"></span><span style="height:20%"></span><span style="height:61%"></span><span style="height:72%"></span><span style="height:14%"></span><span style="height:10%"></span></div>
+        <div class="controls">
+          <button type="button" class="back" aria-label="Back 10 seconds">&minus;10</button>
+          <button type="button" class="play" aria-label="Play Julia">
+            <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+          </button>
+          <button type="button" class="fwd" aria-label="Forward 10 seconds">+10</button>
+          <span class="spacer"></span>
+          <button type="button" class="speed" aria-label="Playback speed">1&times;</button>
+        </div>
+        <audio preload="metadata" src="media/julia.mp3"></audio>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-h">
+    <h2 id="about-h">About</h2>
+
+    <h3>Nowa Slupia</h3>
+    <p>Nowa Slupia (&ldquo;New&rdquo; Slupia) is a village in a rural central Polish valley with 10,000 inhabitants. It lies at the border of a Polish National Park, The Gory Swietokrzyskie, and a forested mountain ridge rising to 600 meters (about 2000 feet) that was a center of armed resistance to the Nazis during WWII. According to the 1931 census, approximately 1,000 of the 1,600 residents of Nowa Slupia were Jewish.</p>
+    <div class="pair">
+      <figure><img class="zoom" src="img/map-poland.jpg" alt="Map of Poland with Nowa Slupia marked" width="380" height="380" loading="lazy"><figcaption>Poland.</figcaption></figure>
+      <figure><img class="zoom" src="img/map-region.jpg" alt="Regional map with Nowa Slupia marked" width="380" height="380" loading="lazy"><figcaption>The region around Nowa Slupia.</figcaption></figure>
+    </div>
+
+    <h3>Our family</h3>
+    <p>My family lived in Nowa Slupia for at least 100 years - from the 1800s to the early 1900s. David Fructman, my great-grandfather, was born in Nowa Slupia on January 26, 1869. When he was 44, David took the &ldquo;Amerika&rdquo; ship from Hamburg, Germany to Toronto, Canada via Ellis Island. He eventually settled in Los Angeles, where he had eight children. David would later bring his immediate family, brothers and sister from Nowa Slupia to North America. His mother, Shirley, remained in Poland, and he returned to visit her near the end of her life. I went with my parents, Norman and Kathy, and my brother Hans to Nowa Slupia in 2003.</p>
+    <figure>
+      <img class="zoom" src="img/family.jpg" alt="The family on the 2003 trip" width="336" height="364" loading="lazy">
+      <figcaption>Our family in 2003.</figcaption>
+    </figure>
+
+    <h3>This project</h3>
+    <p>This site was developed by Julia Kulla-Mader for JOMC 88: Introduction to Multimedia at the University of North Carolina, Chapel Hill. I am a master&rsquo;s student in Information Science at UNC&rsquo;s School of Information and Library Science. My family and I went to Nowa Slupia in 2003 to search for the story of our relatives. After going on the trip I never wanted to think about Nowa Slupia again. However, I have since discovered that there is nothing online about the Jews of Nowa Slupia. This website is an attempt to share what we learned on the trip for anyone else researching what happened to the Jews of Nowa Slupia and that Polish region.</p>
+  </section>
+
+  <section id="links" aria-labelledby="links-h">
+    <h2 id="links-h">Links</h2>
+    <dl class="links">
+      <dt>JewishGen</dt>
+      <dd>JewishGen is the primary online source connecting researchers of Jewish genealogy worldwide.<br><a href="https://www.jewishgen.org/">jewishgen.org</a></dd>
+      <dt>Ellis Island</dt>
+      <dd>Between 1892 and 1924 over 22 million passengers and members of ships&rsquo; crews came through Ellis Island and the Port of New York. At this site, you can research passenger records from ships that brought the Immigrants and see the original manifests with Passengers&rsquo; names.<br><a href="https://www.ellisisland.org/">ellisisland.org</a></dd>
+      <dt>Yizkor Books</dt>
+      <dd>JewishGen maintains translations of many Yizkor books on its site. Yizkor books are accounts of Jewish life in Eastern and Central Europe towns published by groups of former residents, often Holocaust survivors who have found each other in Israel or America.<br><a href="https://www.jewishgen.org/Yizkor/translations.html">jewishgen.org/Yizkor</a></dd>
+    </dl>
+
+    <h3>Contact</h3>
+    <p>For more information on this project, contact Julia Kulla-Mader.</p>
+    <p>For more information on the Kulla-Mader family, contact Norman Kulla.</p>
+  </section>
+</main>
+
+<footer>
+  Originally created in 2006 as a Flash site for JOMC 88 at UNC&#8209;Chapel Hill. Restored in 2026.
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged photo">
+  <button type="button" id="lb-close" aria-label="Close">&times;</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+</div>
+
+<script>
+  (function () {
+    var btn = document.getElementById('theme-toggle');
+    function sync() {
+      var light = document.documentElement.getAttribute('data-theme') === 'light';
+      btn.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
+    }
+    sync();
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('ns-theme', next); } catch (e) {}
+      sync();
+    });
+  })();
+  (function () {
+    var voices = Array.prototype.slice.call(document.querySelectorAll('.voice'));
+    var speeds = [1, 1.25, 1.5, 0.75];
+    function fmt(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + ('0' + (t % 60)).slice(-2); }
+    voices.forEach(function (v) {
+      var a = v.querySelector('audio'), wave = v.querySelector('.wave'), bars = wave.children;
+      var cur = v.querySelector('.cur'), play = v.querySelector('.play'), sp = v.querySelector('.speed');
+      var name = v.querySelector('.voice-name').textContent, si = 0;
+      function dur() { return isFinite(a.duration) && a.duration > 0 ? a.duration : parseFloat(v.dataset.dur); }
+      function draw() {
+        var f = a.currentTime / dur(), on = Math.round(f * bars.length);
+        for (var i = 0; i < bars.length; i++) bars[i].classList.toggle('on', i < on);
+        cur.textContent = fmt(a.currentTime);
+        wave.setAttribute('aria-valuenow', Math.floor(a.currentTime));
+      }
+      function seek(t) { a.currentTime = Math.min(Math.max(0, t), dur() - 0.1); draw(); }
+      play.addEventListener('click', function () {
+        if (a.paused) {
+          voices.forEach(function (o) { if (o !== v) o.querySelector('audio').pause(); });
+          var p = a.play(); if (p && p.catch) p.catch(function () {});
+        } else a.pause();
+      });
+      a.addEventListener('play', function () { v.classList.add('playing'); play.setAttribute('aria-label', 'Pause ' + name); });
+      a.addEventListener('pause', function () { v.classList.remove('playing'); play.setAttribute('aria-label', 'Play ' + name); });
+      a.addEventListener('timeupdate', draw);
+      a.addEventListener('ended', function () { a.currentTime = 0; draw(); });
+      v.querySelector('.back').addEventListener('click', function () { seek(a.currentTime - 10); });
+      v.querySelector('.fwd').addEventListener('click', function () { seek(a.currentTime + 10); });
+      sp.addEventListener('click', function () {
+        si = (si + 1) % speeds.length; a.playbackRate = speeds[si];
+        sp.textContent = speeds[si] + '\u00d7';
+      });
+      function fromPointer(e) { var r = wave.getBoundingClientRect(); seek((e.clientX - r.left) / r.width * dur()); }
+      var dragging = false;
+      wave.addEventListener('pointerdown', function (e) { dragging = true; wave.setPointerCapture(e.pointerId); fromPointer(e); });
+      wave.addEventListener('pointermove', function (e) { if (dragging) fromPointer(e); });
+      wave.addEventListener('pointerup', function () { dragging = false; });
+      wave.addEventListener('pointercancel', function () { dragging = false; });
+      wave.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') { e.preventDefault(); seek(a.currentTime + 5); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); seek(a.currentTime - 5); }
+        else if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); play.click(); }
+      });
+    });
+  })();
+  (function () {
+    var lb = document.getElementById('lightbox');
+    var img = document.getElementById('lb-img');
+    var cap = document.getElementById('lb-cap');
+    var last = null;
+    function close() { lb.classList.remove('open'); img.src = ''; if (last) last.focus(); }
+    document.querySelectorAll('img.zoom').forEach(function (el) {
+      el.tabIndex = 0;
+      function open() {
+        last = el;
+        img.src = el.src; img.alt = el.alt;
+        var fc = el.closest('figure') && el.closest('figure').querySelector('figcaption');
+        cap.textContent = fc ? fc.textContent : el.alt;
+        lb.classList.add('open');
+        document.getElementById('lb-close').focus();
+      }
+      el.addEventListener('click', open);
+      el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+    });
+    lb.addEventListener('click', function (e) { if (e.target !== img) close(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lb.classList.contains('open')) close(); });
+  })();
+</script>
+</body>
+</html>

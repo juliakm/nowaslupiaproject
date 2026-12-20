@@ -1,0 +1,26 @@
+[
+ {
+  "start": 0.74,
+  "end": 19.34,
+  "text": "I'm not from Nowa Slupia, but it was an amazing coincidence that the village where my father was from is probably a hundred miles from Nowa Slupia. I've been there and it looks kind of similar. These are these little teeny agrarian communities.",
+  "logprob": -0.15
+ },
+ {
+  "start": 20.14,
+  "end": 46.5,
+  "text": "I think what's so interesting about it is the fact that here we are today coming from these little villages. So to me, it's a positive for all of us to have seen our roots, which aren't that far back, just our grandparents, your great-grandparents, and to think, how would they view this?",
+  "logprob": -0.08
+ },
+ {
+  "start": 46.5,
+  "end": 72.28,
+  "text": "The fact that here we are with all these modern computers and emails and internet and living in these fast-moving, huge communities when all they knew was farming and very, very simple lifestyles.",
+  "logprob": -0.16
+ },
+ {
+  "start": 72.28,
+  "end": 96.36,
+  "text": "For me, it's very important to acknowledge that we come from such small roots and look how we've flourished as a family, despite what they tried to do to the Jews in terms of stamping them out.",
+  "logprob": -0.1
+ }
+]
