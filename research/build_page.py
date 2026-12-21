@@ -288,4 +288,7 @@ rep('is a village in a rural central Polish valley with 10,000 inhabitants.','is
 a=s.index('map-poland.jpg'); a=s.rindex('    <div class="pair">',0,a); b=s.index('</div>\n',a)+7; s=s[:a]+s[b:]
 rep('David Fruchtman, my great-grandfather, was born in Nowa Slupia on January 26, 1869. When he was 44, David took the &ldquo;Amerika&rdquo; ship from Hamburg, Germany to Toronto, Canada via Ellis Island. He eventually','David Fruchtman, my great-grandfather, left in 1913, when he was 44. He eventually')
 rep('His mother, Shirley, remained','His mother, Sosia, whom the family in America probably called Shirley, remained')
+# Link back to the portfolio at juliakm.com in the footer.
+if 'A project by <a href="https://juliakm.com/">' not in s:
+    s = s.replace('Restored in 2026.\n</footer>', 'Restored in 2026.<br>\n  A project by <a href="https://juliakm.com/">Julia Kulla-Mader</a>.\n</footer>', 1)
 open('index.html','w').write(s); print(len(s),fro)
