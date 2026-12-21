@@ -294,7 +294,7 @@ HOME_CSS = """  .home-link { font-family: var(--sans); font-size: 0.85rem; max-w
   .home-link a:hover { color: var(--text); text-decoration: underline; }
 </style>"""
 if 'class="home-link"' not in s:
-    s = s.replace('<nav class="nav" aria-label="Sections">', '<div class="home-link"><a href="https://juliakm.com/">&larr; Julia Kulla-Mader</a></div>\n<nav class="nav" aria-label="Sections">', 1)
+    s = s.replace('<nav class="nav" aria-label="Sections">', '<div class="home-link"><a href="https://juliakm.com/">&larr; JuliaKM.com</a></div>\n<nav class="nav" aria-label="Sections">', 1)
     s = s.replace('</style>', HOME_CSS, 1)
     s = s.replace('Restored in 2026.\n</footer>', 'Restored in 2026.<br>\n  A project by <a href="https://juliakm.com/">Julia Kulla-Mader</a>.\n</footer>', 1)
 open('index.html','w').write(s); print(len(s),fro)
