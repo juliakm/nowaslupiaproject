@@ -85,7 +85,18 @@ sec=f'''  <section id="map" aria-labelledby="map-h">
 rep('  <section id="voices" aria-labelledby="voices-h">',sec+'  <section id="voices" aria-labelledby="voices-h">')
 rep('<li><a href="#voices">Our stories</a></li>','<li><a href="#map">Map</a></li>\n    <li><a href="#people">People</a></li>\n    <li><a href="#voices">Our stories</a></li>')
 # transcripts
-for f in('dad','mom','julia'):
+# Hans: 2026 follow-up interview, built from Julia's card
+import os
+w=json.load(open('research/audio/hans-wave.json')); a=s.index('      <div class="voice" data-dur="116.1">'); b=s.index('</audio>',a)+len('</audio>\n      </div>\n')
+card=s[a:b].replace('data-dur="116.1"',f'data-dur="{w["dur"]}"').replace('Julia recording','Hans recording').replace('Play Julia','Play Hans (Brother)').replace('media/julia.mp3','media/hans.mp3')
+card=card.replace('<div class="voice-name">Julia</div>','<div class="voice-name">Hans (Brother) <span class="voice-note">in 2026</span></div>').replace(' / 1:56<',f' / {int(w["dur"]//60)}:{int(w["dur"]%60):02d}<').replace('aria-valuemax="116"',f'aria-valuemax="{int(w["dur"])}"')
+img='<img src="img/hans.jpg" alt="" width="75" height="75">' if os.path.exists('img/hans.jpg') else '<span class="initial" aria-hidden="true">H</span>'
+card=card.replace('<img src="img/julia.jpg" alt="" width="75" height="75">',img)
+i=card.index('<div class="wave"'); j=card.index('>',i)+1; k=card.index('</div>',j)
+card=card[:j]+''.join(f'<span style="height:{v}%"></span>' for v in w['bars'])+card[k:]
+assert card.count('julia')==0 and card.count('Julia')==0, card[:300]
+s=s[:b]+card+s[b:]
+for f in('dad','mom','julia','hans'):
     seg=json.load(open(f'research/{f}.json')); sp=''
     for x in seg:
         t=html.escape(x['text'].replace('Noah Slupia','Nowa Slupia').replace('gotta','gotta'),quote=False)
@@ -95,7 +106,7 @@ sp=' '.join(f'<button type="button" data-t="{x["start"]}">{html.escape(x["text"]
 cap='<figcaption>Video: Joanna at Michalina&rsquo;s home.</figcaption>'
 rep(cap,cap+f"""
       <details class="script vscript"><summary>Transcript: Michalina&rsquo;s story, translated by Joanna</summary><p class="vnote">The story is Michalina Rybczynska&rsquo;s. Joanna is translating it into English, so &ldquo;she&rdquo; is usually Michalina. Near the end, Joanna also passes on what &ldquo;the younger lady&rdquo; said. Software made this transcript, and it was then lightly tidied for readability. Select a line to play from there.</p><p>{sp}</p></details>""")
-rep('<p>Listen to the audio to hear our stories.</p>','<p>Listen to the audio to hear our stories, or open a transcript to read along. Select a line to play from there. The transcripts were made by software and may contain small errors.</p>')
+rep('<p>Listen to the audio to hear our stories.</p>','<p>Dad, Mom and I recorded these in 2006. My brother Hans, who was 14 on the trip, recorded his in 2026. Listen to hear our stories, or open a transcript to read along. Select a line to play from there. The transcripts were made by software and may contain small errors.</p>')
 css='''
   /* Map, people, transcripts */
   .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -162,6 +173,8 @@ css='''
   @media (max-width: 559px) { .nav ul { gap: 0.4rem; } }
   .later { font-family: var(--sans); font-size: 0.92rem; color: var(--muted); background: var(--panel); padding: 0.8rem 1rem; border-radius: 6px; }
   .script p { margin: 0; }
+  .voice-note { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); }
+  .voice-head .initial { width: 56px; height: 56px; border-radius: 50%; flex: none; display: grid; place-items: center; background: var(--panel); border: 1px solid var(--line); color: var(--muted); font-size: 1.4rem; }
   .script p.vnote { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); margin-bottom: 0.7rem; }
   .script button { display: inline; text-align: left; font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; border-radius: 3px; }
   .script button:hover { text-decoration: underline; }

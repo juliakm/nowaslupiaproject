@@ -13,6 +13,8 @@ A family history site about a 2003 trip to Nowa Słupia, Poland, published at
 - `research/transcribe.py LANG FILE...` – local transcription (use `pl` for Polish, `auto` to detect).
 - `research/joanna.json` – the video's transcript, checked across two speech models and tidied by hand. The raw output is `research/video/joanna-raw.json`.
 - `research/extract_audio.py IN OUT.wav` – gets the sound out of a video.
+- `research/clean_audio.py IN OUT.mp3 START END` – trims a recording and evens out its noise and loudness to match the others. Hans's 2026 recording starts 2.6 seconds into the original.
+- `research/hans.json` – Hans's transcript; `research/audio/hans-wave.json` – the waveform for his player.
 - `archive/` – the original Flash-era project, including the source video `archive/video.flv`.
 
 Run the scripts from the repository root with a local Python environment (`.venv/bin/python`).
