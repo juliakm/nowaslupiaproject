@@ -3,3 +3,6 @@
 __pycache__/
 research/video/*.flv
 research/video/*.wav
+research/audio/*-original.*
+research/audio/*-raw.json
+research/hans-*
