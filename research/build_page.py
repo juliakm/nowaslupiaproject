@@ -332,6 +332,12 @@ s=s[:a]+'\n        <p class="more-link"><a href="norman.html">Read what Dad wrot
 rep('  .place {','  .more-link { font-family: var(--sans); font-size: 0.9rem; margin: 0.75rem 0 0; }\n  .place {')
 rep('He eventually settled in Los Angeles, where he had eight children.','He eventually settled in Los Angeles, where he had eight children. His wife, Annie Wotman, was born in Opatow in 1883.')
 rep('    <li><a href="#about">About</a></li>\n','    <li><a href="#about">About</a></li>\n    <li><a href="norman.html">Reflection</a></li>\n')
+# Opatow came after Nowa Slupia, per Norman's July 2003 account
+a=s.index('    <p>Later, we went to Opatow.'); b=s.index('</figure>\n',a)+len('</figure>\n'); op=s[a:b]; s=s[:a]+s[b:]
+assert op.count('<p>')==1 and 'img/opatow.jpg' in op
+op=op.replace('Later, we went to Opatow.','From Nowa Slupia, we went on to Opatow.').replace('In Opatow, we also found','In Opatow, we found')
+rep('<h3>Kielce and Opatow</h3>','<h3>Kielce</h3>')
+rep('    <h3>Leaving</h3>\n','    <h3>Opatow</h3>\n'+op+'\n    <h3>Leaving</h3>\n')
 theme=s[s.index('<script>'):s.index('</style>')+8]
 button=s[s.index('  <button type="button" class="theme-toggle"'):s.index('</nav>')]
 foot=s[s.index('<footer'):s.index('</footer>')+9]
