@@ -208,7 +208,11 @@
   .more[hidden] { display: none; }
   .script { margin-top: 0.9rem; }
   .script summary { font-family: var(--sans); font-size: 0.9rem; min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--accent); }
-  @media (max-width: 559px) { .nav ul { gap: 0.4rem; } }
+  @media (max-width: 559px) {
+    html { scroll-padding-top: 6rem; }
+    .nav ul { flex-wrap: wrap; justify-content: flex-start; gap: 0 1.25rem; padding: 0.3rem 0; overflow: visible; }
+    .nav a { padding: 0.5rem 0; font-size: 0.78rem; }
+  }
   .later { font-family: var(--sans); font-size: 0.92rem; color: var(--muted); background: var(--panel); padding: 0.8rem 1rem; border-radius: 6px; }
   .script p { margin: 0; }
   .voice-note { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); }
@@ -256,6 +260,7 @@
  <div class="bar">
   <ul>
     <li><a href="#story">Trip</a></li>
+    <li><a href="norman.html">Norman</a></li>
     <li><a href="#history">History</a></li>
     <li><a href="#people">People</a></li>
     <li><a href="#map">Places</a></li>

@@ -170,7 +170,11 @@ css='''
   .more[hidden] { display: none; }
   .script { margin-top: 0.9rem; }
   .script summary { font-family: var(--sans); font-size: 0.9rem; min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--accent); }
-  @media (max-width: 559px) { .nav ul { gap: 0.4rem; } }
+  @media (max-width: 559px) {
+    html { scroll-padding-top: 6rem; }
+    .nav ul { flex-wrap: wrap; justify-content: flex-start; gap: 0 1.25rem; padding: 0.3rem 0; overflow: visible; }
+    .nav a { padding: 0.5rem 0; font-size: 0.78rem; }
+  }
   .later { font-family: var(--sans); font-size: 0.92rem; color: var(--muted); background: var(--panel); padding: 0.8rem 1rem; border-radius: 6px; }
   .script p { margin: 0; }
   .voice-note { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); }
@@ -327,6 +331,7 @@ a=s.index('src="media/dad.mp3"'); a=s.index('</audio>',a)+8
 s=s[:a]+'\n        <p class="more-link"><a href="norman.html">Read what Dad wrote just after the trip</a></p>'+s[a:]
 rep('  .place {','  .more-link { font-family: var(--sans); font-size: 0.9rem; margin: 0.75rem 0 0; }\n  .place {')
 rep('He eventually settled in Los Angeles, where he had eight children.','He eventually settled in Los Angeles, where he had eight children. His wife, Annie Wotman, was born in Opatow in 1883.')
+rep('    <li><a href="#history">History</a></li>\n','    <li><a href="norman.html">Norman</a></li>\n    <li><a href="#history">History</a></li>\n')
 theme=s[s.index('<script>'):s.index('</style>')+8]
 button=s[s.index('  <button type="button" class="theme-toggle"'):s.index('</nav>')]
 foot=s[s.index('<footer'):s.index('</footer>')+9]
