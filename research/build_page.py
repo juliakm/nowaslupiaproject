@@ -292,7 +292,7 @@ hist=open('research/history.html').read()
 a=s.index('  <section id="story"'); b=s.index('  </section>',a); e=b+len('  </section>\n\n')
 s=s[:b]+'\n'+voices.rstrip()+'\n'+s[b:e]+hist+ppl+mp+s[e:]
 a=s.index('    <li><a href="#top">'); b=s.index('  </ul>',a)
-s=s[:a]+''.join(f'    <li><a href="#{i}">{t}</a></li>\n' for i,t in (('story','Trip'),('history','History'),('people','People'),('map','Places'),('about','About'),('links','Links')))+s[b:]
+s=s[:a]+''.join(f'    <li><a href="#{i}">{t}</a></li>\n' for i,t in (('story','Trip'),('history','History'),('people','People'),('map','Places'),('about','About')))+s[b:]
 rep('<h2 id="story-h">Story</h2>','<h2 id="story-h">Our trip, 2003</h2>')
 LATER='<p class="later"><strong>Added in 2026:</strong> '
 x='had to use other means to research Nowa Slupia.</p>'
@@ -331,7 +331,7 @@ a=s.index('src="media/dad.mp3"'); a=s.index('</audio>',a)+8
 s=s[:a]+'\n        <p class="more-link"><a href="norman.html">Read what Dad wrote just after the trip</a></p>'+s[a:]
 rep('  .place {','  .more-link { font-family: var(--sans); font-size: 0.9rem; margin: 0.75rem 0 0; }\n  .place {')
 rep('He eventually settled in Los Angeles, where he had eight children.','He eventually settled in Los Angeles, where he had eight children. His wife, Annie Wotman, was born in Opatow in 1883.')
-rep('    <li><a href="#history">History</a></li>\n','    <li><a href="norman.html">Norman</a></li>\n    <li><a href="#history">History</a></li>\n')
+rep('    <li><a href="#about">About</a></li>\n','    <li><a href="#about">About</a></li>\n    <li><a href="norman.html">Reflection</a></li>\n')
 theme=s[s.index('<script>'):s.index('</style>')+8]
 button=s[s.index('  <button type="button" class="theme-toggle"'):s.index('</nav>')]
 foot=s[s.index('<footer'):s.index('</footer>')+9]
@@ -358,7 +358,7 @@ open('norman.html','w').write(f'''<!DOCTYPE html>
   <article>
     <h1>Norman&rsquo;s reflection</h1>
     <p class="place">Written July 23, 2003, just after our trip to Nowa Slupia, Poland</p>
-    <p class="later">My dad, Norman Kulla, titled this &ldquo;Musings.&rdquo; These are his words. In 2026 I added the headings, corrected one typo and made two cuts, each marked [&hellip;]: a passage about Michalina&rsquo;s family and part of a long guidebook quotation. Some of what he was still looking for has since been found. See <a href="index.html#history">What happened</a>.</p>
+    <p class="later">These are the reflections of my dad, Norman Kulla, in 2003. In 2026, I added the headings, and made some small edits. Some of what he was still looking for has since been found. See <a href="index.html#history">What happened</a>.</p>
 {open('research/norman.html').read().rstrip()}
     <p>Sincerely,</p>
     <p>Norman Kulla<br>July 23, 2003</p>
