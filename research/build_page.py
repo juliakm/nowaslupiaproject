@@ -56,7 +56,7 @@ sec=f'''  <section id="map" aria-labelledby="map-h">
     <h2 id="people-h">People</h2>
     <h3>{len(people)} Jews of Nowa Slupia, by name</h3>
     <p>This list was put together in December 2026 from marriage extracts, community histories and survivor testimony. It is a beginning. About 1,200 Jews belonged to the community in 1933, and around 2,000 people were held in the ghetto, so most names are still missing.</p>
-    <p>The list includes {fro} people with a form of the Fruchtman name. Two of these people could be related to our family. <strong>Bajla Frochtman</strong>, born about 1845 to Dawid and Szandla in Stara Slupia, is close in age to David&rsquo;s father Israel, born in 1843. She could be his sister. <strong>Herschel Frochtmann</strong> is remembered by Fred Baum as a young man who fought the Germans and was shot near the end of the war.</p>
+    <p>The list includes {fro} people with a form of the Fruchtman name. Two of these people could be related to our family. <strong>Etla Frochtman</strong>, born about 1837 in Nowa Slupia, was probably a sister of David&rsquo;s father, Israel. Her parents are listed as Herszl and Laia, and his marriage certificate names his as Herscheh and Laja. <strong>Herschel Frochtmann</strong> is remembered by Fred Baum as a young man who fought the Germans and was shot near the end of the war.</p>
     <div class="tools">
       <label for="people-q">Search names, places or sources</label>
       <input id="people-q" type="search" autocomplete="off">
@@ -304,4 +304,68 @@ rep('His mother, Shirley, remained','His mother, Sosia, whom the family in Ameri
 # Link back to the portfolio at juliakm.com in the footer.
 if 'A project by <a href="https://juliakm.com/">' not in s:
     s = s.replace('Restored in 2026.\n</footer>', 'Restored in 2026.<br>\n  A project by <a href="https://juliakm.com/">Julia Kulla-Mader</a>.\n</footer>', 1)
+
+# --- Norman's 2003 reflection (norman.html, text in research/norman.html) ---
+s=s.replace('<title>What Happened to the Jews of Nowa Slupia?</title>','<title>What Happened to the Jews of Nowa Slupia, Poland?</title>')
+rep('<h1>What Happened to the Jews of Nowa Slupia?</h1>','<h1>What Happened to the Jews of Nowa Slupia?</h1>\n    <p class="place">Nowa Slupia, Poland</p>')
+rep('\n  /* Links */','''
+  .place { font-family: var(--sans); font-size: 0.95rem; color: var(--muted); margin: 0 0 1.5rem; }
+  blockquote { margin: 1.5rem 0; padding: 0.1rem 0 0.1rem 1.25rem; border-left: 3px solid var(--accent); }
+  blockquote p:last-child { margin-bottom: 0; }
+  blockquote .by { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
+
+  /* Links */''')
+def quote(t,by): return f'\n    <blockquote><p>{t}</p><p class="by">{by}</p></blockquote>'
+DAD='Norman (Dad), <a href="norman.html">writing in July 2003</a>'
+a=s.index('She agreed to meet with us.'); a=s.index('</p>',a)+4
+s=s[:a]+quote('We were invited in, served tea and cookies, and enjoyed a Polish hospitality.',DAD)+s[a:]
+a=s.index('There was no evidence that this land was the resting place of anyone.'); a=s.index('</p>',a)+4
+s=s[:a]+quote('According to the tourist official, we were only the second Jews who had ever come to Nowa Slupia searching for their personal history.',DAD)+s[a:]
+a=s.index('My dad left thinking that he did not have the resolution'); a=s.index('</p>',a)+4
+s=s[:a]+quote('How should I view my lineal ancestors&rsquo; neighbors, compatriots, customers, and friends.... enemies?',DAD)+s[a:]
+a=s.index('src="media/dad.mp3"'); a=s.index('</audio>',a)+8
+s=s[:a]+'\n        <p class="more-link"><a href="norman.html">Read what Dad wrote just after the trip</a></p>'+s[a:]
+rep('  .place {','  .more-link { font-family: var(--sans); font-size: 0.9rem; margin: 0.75rem 0 0; }\n  .place {')
+rep('He eventually settled in Los Angeles, where he had eight children.','He eventually settled in Los Angeles, where he had eight children. His wife, Annie Wotman, was born in Opatow in 1883.')
+theme=s[s.index('<script>'):s.index('</style>')+8]
+button=s[s.index('  <button type="button" class="theme-toggle"'):s.index('</nav>')]
+foot=s[s.index('<footer'):s.index('</footer>')+9]
+a=s.index("  (function () {\n    var btn = document.getElementById('theme-toggle');"); toggle=s[a:s.index('  })();\n',a)+8]
+open('norman.html','w').write(f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norman&rsquo;s reflection, July 2003 | Nowa Slupia, Poland</title>
+<meta name="description" content="Norman Kulla&rsquo;s reflection on his family&rsquo;s July 2003 trip to Nowa Slupia and Opatow, Poland.">
+{theme}
+</head>
+<body>
+
+<nav class="nav" aria-label="Site">
+ <div class="bar">
+  <ul>
+    <li><a href="index.html#voices">&larr; Back to the trip</a></li>
+  </ul>
+{button}</nav>
+
+<main>
+  <article>
+    <h1>Norman&rsquo;s reflection</h1>
+    <p class="place">Written July 23, 2003, just after our trip to Nowa Slupia, Poland</p>
+    <p class="later">My dad, Norman Kulla, titled this &ldquo;Musings.&rdquo; These are his words. In 2026 I added the headings, corrected one typo and made two cuts, each marked [&hellip;]: a passage about Michalina&rsquo;s family and part of a long guidebook quotation. Some of what he was still looking for has since been found. See <a href="index.html#history">What happened</a>.</p>
+{open('research/norman.html').read().rstrip()}
+    <p>Sincerely,</p>
+    <p>Norman Kulla<br>July 23, 2003</p>
+    <p><a href="index.html#voices">Listen to Norman&rsquo;s 2006 recording</a></p>
+  </article>
+</main>
+
+{foot}
+
+<script>
+{toggle}</script>
+</body>
+</html>
+''')
 open('index.html','w').write(s); print(len(s),fro)
