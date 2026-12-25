@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norman&rsquo;s reflection, July 2003 | Nowa Slupia, Poland</title>
+<meta name="description" content="Norman Kulla&rsquo;s reflection on his family&rsquo;s July 2003 trip to Nowa Slupia and Opatow, Poland.">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('ns-theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') {
+      t = document.documentElement.getAttribute('data-theme');
+      if (t !== 'light' && t !== 'dark') t = (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #141210;
+    --panel: #1d1a17;
+    --text: #e9e4dc;
+    --muted: #a99f92;
+    --accent: #c9a45c;
+    --line: #3a342d;
+    --navbg: rgba(20, 18, 16, 0.94);
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f4ee;
+    --panel: #ece6dc;
+    --text: #221e1a;
+    --muted: #665d52;
+    --accent: #87642a;
+    --line: #d9d0c3;
+    --navbg: rgba(247, 244, 238, 0.94);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--serif);
+    font-size: 1.125rem;
+    line-height: 1.65;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  /* Navigation */
+  .nav {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--navbg);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav .bar { max-width: 46rem; margin: 0 auto; padding: 0 0.5rem 0 1rem; display: flex; align-items: center; gap: 0.5rem; }
+  .nav ul {
+    list-style: none; margin: 0; padding: 0; flex: 1;
+    display: flex; justify-content: space-between; gap: 0.75rem; overflow-x: auto;
+  }
+  @media (min-width: 560px) { .nav ul { justify-content: flex-start; gap: 1.75rem; } }
+  .nav a {
+    display: block; padding: 0.9rem 0;
+    font-family: var(--sans); font-size: clamp(0.68rem, 2.9vw, 0.85rem); letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--muted); text-decoration: none; white-space: nowrap;
+  }
+  .nav a:hover { color: var(--text); }
+  .theme-toggle {
+    flex: none; width: 44px; height: 44px; display: grid; place-items: center;
+    background: none; border: 0; border-radius: 50%; color: var(--muted); cursor: pointer;
+  }
+  .theme-toggle:hover { color: var(--text); background: var(--panel); }
+  .theme-toggle svg { width: 20px; height: 20px; }
+  .theme-toggle .sun { display: none; }
+  :root[data-theme="light"] .theme-toggle .sun { display: block; }
+  :root[data-theme="light"] .theme-toggle .moon { display: none; }
+  .lightbox { color: #e9e4dc; }
+
+  /* Layout */
+  main { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem 4rem; }
+  header.hero { text-align: center; padding: 2.5rem 0 1rem; }
+  header.hero img { width: 100%; height: auto; border-radius: 4px; display: block; }
+  h1 {
+    font-weight: normal; font-size: clamp(1.9rem, 6vw, 2.8rem); line-height: 1.15;
+    margin: 1.75rem 0 0.5rem;
+  }
+  .lede { font-size: 1.2rem; color: var(--text); text-align: left; }
+  section { padding-top: 2.5rem; }
+  h2 {
+    font-family: var(--sans); font-weight: 600; font-size: 0.85rem;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent);
+    border-top: 1px solid var(--line); padding-top: 2rem; margin: 0 0 0.5rem;
+  }
+  h3 { font-weight: normal; font-size: 1.6rem; line-height: 1.25; margin: 2.25rem 0 0.75rem; }
+  p { margin: 0 0 1.1rem; }
+
+  /* Figures */
+  figure { margin: 1.75rem 0; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 4px; background: var(--panel); }
+  figcaption { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
+  .pair { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.75rem 0; }
+  .pair figure { margin: 0; }
+  @media (min-width: 560px) {
+    .pair { grid-template-columns: 1fr 1fr; }
+    figure.narrow { max-width: 70%; margin-left: auto; margin-right: auto; }
+  }
+  .zoom { cursor: zoom-in; }
+
+  /* Media */
+  video { width: 100%; height: auto; display: block; border-radius: 4px; background: #000; }
+  .voices { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin: 1.5rem 0; }
+  @media (min-width: 560px) { .wave { gap: 2px; } }
+  .voice {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 1rem;
+  }
+  .voice-head { display: flex; align-items: center; gap: 0.85rem; margin-bottom: 0.75rem; }
+  .voice-head img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; }
+  .voice-name { font-size: 1.2rem; line-height: 1.2; }
+  .voice-time { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .wave {
+    position: relative; height: 56px; display: flex; align-items: center; gap: 1px;
+    cursor: pointer; touch-action: none; border-radius: 4px; margin-bottom: 0.6rem;
+  }
+  .wave span { flex: 1 1 0; min-width: 0; background: var(--line); border-radius: 1px; }
+  .wave span.on { background: var(--accent); }
+  .controls { display: flex; align-items: center; gap: 0.35rem; font-family: var(--sans); }
+  .controls button {
+    min-width: 44px; height: 44px; padding: 0 0.6rem; border-radius: 22px;
+    border: 1px solid var(--line); background: transparent; color: var(--text);
+    font: inherit; font-size: 0.85rem; cursor: pointer; display: grid; place-items: center;
+  }
+  .controls button:hover { border-color: var(--muted); }
+  .controls .play { background: var(--accent); border-color: var(--accent); color: var(--bg); width: 52px; height: 52px; border-radius: 50%; padding: 0; }
+  .controls .play svg { width: 22px; height: 22px; }
+  .controls .play .i-pause { display: none; }
+  .voice.playing .play .i-play { display: none; }
+  .voice.playing .play .i-pause { display: block; }
+  .controls .spacer { flex: 1; }
+  .voice audio { display: none; }
+
+  /* Map, people, transcripts */
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1rem; }
+  .tabs button, .more {
+    min-height: 44px; padding: 0 1rem; border-radius: 22px; border: 1px solid var(--line);
+    background: transparent; color: var(--text); font: 0.9rem var(--sans); cursor: pointer;
+  }
+  .tabs button:hover, .more:hover { border-color: var(--muted); }
+  .tabs [aria-selected="true"], .tabs [aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  .note { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); }
+  .mapview[hidden] { display: none; }
+  .mapbox { position: relative; background: var(--panel); border-radius: 4px; overflow: hidden; }
+  .mapbox svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .mapbox path { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+  .mapbox .land { fill: var(--line); stroke: var(--panel); }
+  .mapbox .home { fill: var(--bg); stroke: var(--muted); }
+  .mapbox .wood { fill: #6f8a5a; fill-opacity: 0.28; }
+  .mapbox .water { stroke: #6c96b0; stroke-width: 1.2; }
+  .mapbox .minor { stroke: var(--muted); stroke-opacity: 0.6; stroke-width: 1.2; }
+  .mapbox .major { stroke: var(--muted); stroke-width: 3; }
+  .mapbox .zone { stroke: var(--accent); stroke-opacity: 0.55; stroke-width: 15; }
+  .mapbox .route { stroke: var(--accent); stroke-width: 2.5; stroke-dasharray: 2 6; }
+  .pin { position: absolute; width: 0; height: 0; font-family: var(--sans); }
+  .pin b {
+    position: absolute; left: -12px; top: -12px; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--text); color: var(--bg); font-size: 0.8rem; line-height: 1; box-shadow: 0 0 0 2px var(--panel);
+  }
+  .pin i {
+    position: absolute; left: 16px; top: -0.75rem; white-space: nowrap; font-style: normal; font-size: 0.85rem; line-height: 1.5rem; color: var(--text);
+    text-shadow: 0 0 3px var(--panel), 0 0 3px var(--panel), 0 0 5px var(--panel), 0 0 5px var(--panel);
+  }
+  .pin.down i { left: auto; right: -0.6rem; top: 1.6rem; }
+  .pin.up i { left: -1.9rem; top: -2.4rem; }
+  .pin.left i { left: auto; right: 16px; }
+  @media (max-width: 559px) { .pin i { display: none; } }
+  .sites { padding-left: 1.5rem; margin: 1.25rem 0; }
+  .sites li { margin-bottom: 0.6rem; }
+  .sites a { font-family: var(--sans); font-size: 0.85rem; white-space: nowrap; }
+  .tools label { display: block; font-family: var(--sans); font-size: 0.9rem; margin-bottom: 0.35rem; }
+  .tools input {
+    width: 100%; height: 44px; padding: 0 0.75rem; margin-bottom: 0.75rem; border: 1px solid var(--line); border-radius: 6px;
+    background: var(--panel); color: var(--text); font: 1rem var(--sans);
+  }
+  .people { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 0.9rem; line-height: 1.5; table-layout: fixed; }
+  .people th { text-align: left; font-weight: 600; color: var(--muted); padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1px solid var(--muted); }
+  .people td { vertical-align: top; padding: 0.75rem 0.75rem 0.75rem 0; border-bottom: 1px solid var(--line); overflow-wrap: break-word; }
+  .people td:first-child { font-weight: 600; }
+  .people th:nth-child(1) { width: 23%; } .people th:nth-child(2) { width: 15%; } .people th:nth-child(3) { width: 26%; }
+  .people small { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 0.3rem; }
+  @media (max-width: 559px) {
+    .people thead { display: none; }
+    .people, .people tbody, .people tr, .people td { display: block; }
+    .people tr { padding: 0.85rem 0; border-bottom: 1px solid var(--line); }
+    .people td { border: 0; padding: 0 0 0.25rem; }
+    .people td:empty { display: none; }
+    .people td:first-child { font-size: 1.05rem; }
+    .people td:nth-child(2)::before { content: "Born "; color: var(--muted); }
+  }
+  .more { margin: 1.25rem 0 0; }
+  .more[hidden] { display: none; }
+  .script { margin-top: 0.9rem; }
+  .script summary { font-family: var(--sans); font-size: 0.9rem; min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--accent); }
+  @media (max-width: 559px) {
+    html { scroll-padding-top: 6rem; }
+    .nav ul { flex-wrap: wrap; justify-content: flex-start; gap: 0 1.25rem; padding: 0.3rem 0; overflow: visible; }
+    .nav a { padding: 0.5rem 0; font-size: 0.78rem; }
+  }
+  .later { font-family: var(--sans); font-size: 0.92rem; color: var(--muted); background: var(--panel); padding: 0.8rem 1rem; border-radius: 6px; }
+  .script p { margin: 0; }
+  .voice-note { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); }
+  .voice-head .initial { width: 56px; height: 56px; border-radius: 50%; flex: none; display: grid; place-items: center; background: var(--panel); border: 1px solid var(--line); color: var(--muted); font-size: 1.4rem; }
+  .script p.vnote { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); margin-bottom: 0.7rem; }
+  .script button { display: inline; text-align: left; font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; border-radius: 3px; }
+  .script button:hover { text-decoration: underline; }
+  .script button.now { background: var(--accent); color: var(--bg); }
+
+  .more-link { font-family: var(--sans); font-size: 0.9rem; margin: 0.75rem 0 0; }
+  .place { font-family: var(--sans); font-size: 0.95rem; color: var(--muted); margin: 0 0 1.5rem; }
+  blockquote { margin: 1.5rem 0; padding: 0.1rem 0 0.1rem 1.25rem; border-left: 3px solid var(--accent); }
+  blockquote p:last-child { margin-bottom: 0; }
+  blockquote .by { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
+
+  /* Links */
+  .links dt { font-size: 1.2rem; margin-top: 1.25rem; }
+  .links dd { margin: 0.25rem 0 0; color: var(--text); }
+  .links dd a { font-family: var(--sans); font-size: 0.9rem; word-break: break-all; }
+
+  footer {
+    max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 3rem;
+    border-top: 1px solid var(--line);
+    font-family: var(--sans); font-size: 0.85rem; color: var(--muted);
+  }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed; inset: 0; z-index: 50; display: none;
+    background: rgba(0,0,0,0.92); padding: 1rem;
+    align-items: center; justify-content: center; flex-direction: column;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { width: min(100%, 720px); max-height: 85vh; object-fit: contain; }
+  .lightbox p { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); margin: 0.75rem 0 0; text-align: center; }
+  .lightbox button {
+    position: absolute; top: 0.5rem; right: 0.75rem;
+    background: none; border: 0; color: var(--text); font-size: 2rem; cursor: pointer; padding: 0.5rem;
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Site">
+ <div class="bar">
+  <ul>
+    <li><a href="index.html#voices">&larr; Back to the trip</a></li>
+  </ul>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+ </div>
+</nav>
+
+<main>
+  <article>
+    <h1>Norman&rsquo;s reflection</h1>
+    <p class="place">Written July 23, 2003, just after our trip to Nowa Slupia, Poland</p>
+    <p class="later">These are the reflections of my dad, Norman Kulla, in 2003. In 2026, I added the headings, and made some small edits. Some of what he was still looking for has since been found. See <a href="index.html#history">What happened</a>.</p>
+    <p>Nowa Slupia is a village in a rural Polish valley of about 10,000 people. It lies at the foot of a Polish National Park, The Gory Swietokrzyskie, and a forested mountain ridge rising to 600 meters (about 2000 feet) that was a center of armed resistance to the Nazis during WWII. It is about 30 kilometers east of the provincial center of Kielce, 120 kilometers northeast of Krakow and 100 miles south of Warsaw. According to the 1931 census, approximately 1000 of the 1600 residents of the village were Jewish. When visiting in July 2003 with my wife, daughter, youngest son and Polish Jewish guide (a graduate student in Krakow), I observed a gravestone memorial depicting a rifle, violin and resistance flag on the front lawn of a residence in Nowa Slupia. The gravestone stated that the memorial was for a freedom fighter that died in Auschwitz in 1944. As discussed later, Polish resistance to the Nazis should not imply a brotherhood-in-arms of Jews and Christians. There was no evidence on the observed memorial of any Jewish sympathies or relation.</p>
+    <h3>Our family’s records</h3>
+    <p>On my visit I explored my family’s roots in Nowa Slupia. I had already obtained the birth certificate of my maternal grandfather, David Fruchtman, a.k.a. David Frochtman, a.k.a. David Fruchtmann, born in Nowa Slupia on January 26, 1869. In Poland I obtained David’s parents’ marriage certificate: this document stated David’s parents, Israel Frochtman (born 1843 in Nowa Slupia) and Sosia (Mandel) Frochtman (born in 1845 to Majer &amp; Prywa Mandel of nearby Lagow), were married on July 6, 1864 in Opatow (a.k.a. Apts, a.k.a. Opta where David’s wife-to-be, Annie R. Wotman, was born September 18, 1883); Israel’s parents, Herscheh &amp; Laja Frochtman, also of Nowa Slupia, gave the groom away at Israel and Sosia’s 1864 wedding. I’m searching for documentation to confirm that David married his beloved Annie on June 12, 1900 in Opatow, and Lillian, their first child, was born in Nowa Slupia on September 19, 1902.</p>
+    <p>At 44 years of age, David departed on the “Amerika” from Hamburg, Germany in route to Toronto, Canada via Ellis Island, where he arrived December 20, 1913. His place of residence on his passenger records was Slupia, Russia (in 1913 there was no Poland - during this period Nowa Slupia was part of Russia). David would later bring his immediate family, brothers and sister to North America. His mother remained in Poland where he returned to visit her near the end of her life.</p>
+    <p>If we assume that David’s grandparents were born at least twenty years before David’s father Israel was born, it is likely that Fruchtmans’, a.k.a. Frochtmans’, a.k.a. Fruchtmanns’, lived in Nowa Slupia for 100 years or more. My research also linked the family to Warsaw, nearby Lubin and Krakow, Poland plus the Lwow, Tarnopol, and Wojewodztwa areas of the Ukraine. There is an ongoing project to catalog and index approximately 10,000,000 Polish records of Jewish births, marriages and death dating back to 1808. Currently, the project is about 20% complete.</p>
+    <h3>Meeting Michalina</h3>
+    <p>Other than documents connecting Frochtmans to Nowa Slupia, what other evidence of Frochtman or Jewish heritage did I find in Nowa Slupia?</p>
+    <p>We visited the local tourist office. The friendly operator immediately sought to help us in our quest and called a woman who he said would recall the Jews. She agreed to meet with us. He closed the tourist office and walked us the approximate one-quarter mile to her home located on a dirt road across a creek behind the town center. We were invited in, served tea and cookies, and enjoyed a Polish hospitality.</p>
+    <p>Our friendly elderly Nowa Slupian, Michalina Rybczynska, who was born in 1917, told us that Jews owned and operated all the businesses in town when she moved into the village as a little girl in the 1920’s. She was a friend with the Jews as was her father. […] Later, the elderly lady offered to ride in our car and point out the locations where once there was Jewish establishments, including the cemetery. We drove around the town with her pointing out, “Here was the fruit market, this was the butcher, this was the tailor, the bakery, the restaurant, the cafe, etc.” and “this was the cemetery.” She declined to get out of the car at the cemetery “because she didn’t want to cause trouble for her daughter and son-in-law” who shared her residence. The former Jewish cemetery was now a fire station with a field adjacent. There were no gravestones. There was no memorial plaque. There was no evidence that this land was the resting place of anyone.</p>
+    <p>Although before WWII Jews owned virtually all land and improvements, operated all businesses, and constituted approximately two-thirds of the population, there is no evidence today that Jews ever lived in Nowa Slupia. According to the tourist official, we were only the second Jews who had ever come to Nowa Slupia searching for their personal history. The first Jews were searching for land they believed they owned.</p>
+    <h3>Opatow</h3>
+    <p>From Nowa Slupia we drove on to Opatow, where my grandmother Annie was born and David &amp; Annie married. It lies 30 kilometers east of Nowa Slupia on a significant transport route between Warsaw-Rzeszow and Kielce-Lublin. With a municipal charter dating back to 1282 and history for merchant trading, Opatow has a tradition as an administrative center. Like Nowa Slupia, Jews played a large role in civic life and constituted approximately two-thirds of the population according to the 1931 census. Five survivors of the Holocaust from Opatow (a.k.a. Apts) have posted on jewishgen.org a seventeen page English abstract of their Memorial Book, plus a Yizkor Book. It is a heart wrenching account of their survival and the demise of many of their brethren. They conclude their Memorial with the following:</p>
+    <blockquote>
+    <p>“In 1944 there were still 1,500 Apt Jews alive. But to our great sorrow only 300 Jews survived the war. These are scattered today in all parts of the world.</p>
+    <p>We, the survivors, were forced to begin life anew and strike roots in strange fields. In Apt itself, not a sign of Jews or of the Jewish community that existed for hundreds of years was left. The German murderers uprooted every trace of Jewish life in Apt.</p>
+    <p>Pinchas Hochmitz<br>Eliyahu Silberberg<br>Rivke Katz<br>Meir Lustman<br>Shlomo Feidman</p></blockquote>
+    <p>Included in their Yizkor Book are:</p>
+    <blockquote>
+    <p>Fruchtman Volf, wife Sarah, children Hindele, Yosef;<br>Wotman Yechiel, wife Reyzel, children Nechte, Feyge-Sheyndel, Avraham;<br>Wotman Zalman, wife Sarah</p></blockquote>
+    <p>(Wotman is the maiden name of my grandmother, Annie R. (Wotman) Fruchtman.)</p>
+    <p>We were directed to a park where the Jewish cemetery in Opatow had been. I estimate the park consisted of twenty-five acres or more of a forested area, with a school built in the center. At the back of the park, near where a handful of teenagers were drinking alcohol and smoking marijuana, we found the only evidence of Jewish life in Opatow: flat on their back, facing skyward, nine concrete slabs embedded with partial Hebrew gravestones arranged in the shape of a menorah. There was no other evidence that the park had been a cemetery, although there was a peculiar broken concrete sculpture that included a Star of David near the park’s entrance.</p>
+    <h3>“My Polish soul”</h3>
+    <p>I await further response for my record requests for birth, death and marriages of my ancestors from Polish officials in Kielce, Nowa Slupia, Opatow and Sandomierz.</p>
+    <p>I also await reconciliation of my Polish soul. Although I have Romanian and other blood in my heritage (Austrian? Slovenian?), there is a Polish history that my lineal ancestors have passed on through me. How should I view my lineal ancestors’ neighbors, compatriots, customers, and friends.... enemies?</p>
+    <p>Last night I finished reading Brothers In Arms by Peter Duffy, “the true story of the Bielski brothers who built a secret town in the heart of the forest to save their people from the Nazis.” Tuvia, Asael &amp; Zus Bielski were Jewish partisans who partnered with Christian Poles and Russian partisans to save perhaps 1000 or more Jewish lives. Situated in what is now Belarus in a physical location remarkably similar to Nowa Slupia, these brothers fought Nazis, anti-Semitic Poles, and even Jews who challenged their authority. Although their commitment to saving Jews is beyond question, they were violent cruel men. If I had found myself in a time and place where I was given the choice, I concluded that I would have joined with them and behaved similarly.</p>
+    <p>When the Nazis invaded Poland, every Pole had to make life or death choices. Although the Nazis proceeded during WWII with deadly efficiency to eliminate Jews as a people, they did not target only Jews. Brothers In Arms details that the Nazis and their Polish collaborators killed many non-Jews who helped Jews, and Poles who simply didn’t cooperate satisfactorily. The Bielski brothers killed Nazis and collaborating Poles with equal disdain. They also avoided the anti-Semitic partisans who opposed the Nazis and their collaborators but who did not oppose the Jews cruel elimination.</p>
+    <p>If you or your family were a Christian Pole during WWII, would you have helped the Jews, tried to stay uninvolved, or collaborated with the Nazis?</p>
+    <p>In a world where killing was a common outcome in daily life, there was wariness, alliances of convenience, and enormous strain. It was not a time to “have a nice day.” With this background, my soul is not so quick to condemn all Poles.</p>
+    <p>But anti-Semitism is deeply imbued in Polish history. Our Jewish Polish guide reported that there are estimated to be 1,100 Jews in Poland, 100 of whom live in Krakow, of which she is one. After WWII she said there were 300,000 Jewish survivors of the 3,000,000 Polish Jews who constituted somewhere between 20-25% of all Poles before WWII. In addition, 300,000 Russian Jews came to Poland, bringing the post-WWII Jewish population to 600,000. Despite the many opportunities presented abroad after WWII, it is simply inexplicable that a hospitable environment for Jews in Poland would leave such a paltry community remaining, absent Polish antipathy toward Jews. I note that Kielce, the main town between Warsaw &amp; Krakow, the largest town near Nowa Slupia, was the site of a July 1946 pogrom. According to The Rough Guide to Poland by Mark Salter and Jonathan Bousfield, Fifth Edition, 2002, at page 491:</p>
+    <blockquote>
+    <p>“[…] killing 42 people and wounding another forty over a period of hours, with no sign of intervention from the local police. […]”</p>
+    </blockquote>
+    <p>Stalinist era executions for the killings and subsequent apologies notwithstanding, I contend I have a legitimate question in inquiring about the root of Polish anti-Semitism. Given the importance of the Catholic Church in Poland I suspect the Church’s teachings and practices must play some role in explaining Polish anti-Semitism. I am ignorant of what the Church’s efforts have been to address this question, so I apologize if an analysis is available of which I am uninformed. I do pledge to pursue the answer to this question over time. With the answer may lie my own resolution of whether I explore further my Polish heritage, or, share my beloved grandfather David’s farewell bid to his Polish roots: good riddance.</p>
+    <p>Sincerely,</p>
+    <p>Norman Kulla<br>July 23, 2003</p>
+    <p><a href="index.html#voices">Listen to Norman&rsquo;s 2006 recording</a></p>
+  </article>
+</main>
+
+<footer>
+  Originally created in 2006 as a Flash site for JOMC 88 at UNC&#8209;Chapel Hill. Restored in 2026.<br>
+  A project by <a href="https://juliakm.com/">Julia Kulla-Mader</a>.
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('theme-toggle');
+    function sync() {
+      var light = document.documentElement.getAttribute('data-theme') === 'light';
+      btn.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
+    }
+    sync();
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('ns-theme', next); } catch (e) {}
+      sync();
+    });
+  })();
+</script>
+</body>
+</html>

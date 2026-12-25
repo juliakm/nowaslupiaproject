@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What Happened to the Jews of Nowa Slupia?</title>
+<title>What Happened to the Jews of Nowa Slupia, Poland?</title>
 <meta name="claude:search" content="A restored family history website about a 2003 trip to a village in Poland searching for traces of its Jewish community. Readers scroll through the story with photos and a video, read what happened to the community in 1942, explore maps of the places mentioned, search a sourced table of named residents, and play family recordings with read-along transcripts. Quiet photo-essay layout with light and dark themes.">
 <meta name="description" content="In 2003, the Kulla-Mader family traveled to Nowa Slupia, Poland, looking for their family and evidence of Jewish life in the town.">
 <script>
@@ -208,7 +208,11 @@
   .more[hidden] { display: none; }
   .script { margin-top: 0.9rem; }
   .script summary { font-family: var(--sans); font-size: 0.9rem; min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--accent); }
-  @media (max-width: 559px) { .nav ul { gap: 0.4rem; } }
+  @media (max-width: 559px) {
+    html { scroll-padding-top: 6rem; }
+    .nav ul { flex-wrap: wrap; justify-content: flex-start; gap: 0 1.25rem; padding: 0.3rem 0; overflow: visible; }
+    .nav a { padding: 0.5rem 0; font-size: 0.78rem; }
+  }
   .later { font-family: var(--sans); font-size: 0.92rem; color: var(--muted); background: var(--panel); padding: 0.8rem 1rem; border-radius: 6px; }
   .script p { margin: 0; }
   .voice-note { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); }
@@ -217,6 +221,12 @@
   .script button { display: inline; text-align: left; font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; border-radius: 3px; }
   .script button:hover { text-decoration: underline; }
   .script button.now { background: var(--accent); color: var(--bg); }
+
+  .more-link { font-family: var(--sans); font-size: 0.9rem; margin: 0.75rem 0 0; }
+  .place { font-family: var(--sans); font-size: 0.95rem; color: var(--muted); margin: 0 0 1.5rem; }
+  blockquote { margin: 1.5rem 0; padding: 0.1rem 0 0.1rem 1.25rem; border-left: 3px solid var(--accent); }
+  blockquote p:last-child { margin-bottom: 0; }
+  blockquote .by { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
 
   /* Links */
   .links dt { font-size: 1.2rem; margin-top: 1.25rem; }
@@ -254,7 +264,7 @@
     <li><a href="#people">People</a></li>
     <li><a href="#map">Places</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="#links">Links</a></li>
+    <li><a href="norman.html">Reflection</a></li>
   </ul>
   <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme">
     <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -267,6 +277,7 @@
   <header class="hero">
     <img src="img/home-prayer-photo.jpg" alt="The family photo David Fruchtman carried in his prayer book" width="800" height="492">
     <h1>What Happened to the Jews of Nowa Slupia?</h1>
+    <p class="place">Nowa Slupia, Poland</p>
     <p class="lede">In 2003, my brother, parents, and I went to Nowa Slupia, Poland looking for our family and evidence of Jewish life in the town. Although my great-grandfather, David Fruchtman, left Nowa Slupia in 1913, his family lived for at least 100 years in this town. We arrived in Nowa Slupia armed with a photo that David had kept in his prayer book and the only words that David ever spoke of his life in Poland, &ldquo;Good Riddance.&rdquo;</p>
   </header>
 
@@ -288,7 +299,7 @@
     </figure>
     <p>On a side note, one of the unique challenges of searching for information on the Fruchtman family is that the name changes depending on the historical document. For instance, David Fruchtman is also known as David Fruchtmann and David Frochtman.</p>
 
-    <h3>Kielce and Opatow</h3>
+    <h3>Kielce</h3>
     <p>It would have been very difficult to find Nowa Slupia and communicate with anyone without the help of our guide, Joanna. Joanna is a graduate student in Krakow focusing on Jewish Studies. She recently discovered that she was part-Jewish and is now a practicing Orthodox Jew.</p>
     <figure class="narrow">
       <img class="zoom" src="img/guide.jpg" alt="Joanna, the family's guide" width="336" height="364" loading="lazy">
@@ -299,11 +310,6 @@
       <img class="zoom" src="img/records.jpg" alt="The Kielce Hall of Records, a former synagogue" width="336" height="364" loading="lazy">
       <figcaption>The Hall of Records in Kielce.</figcaption>
     </figure>
-    <p>Later, we went to Opatow. Opatow is the closest major town to Nowa Slupia. In Opatow, we also found a small, unkept memorial to the Jews of the city who died in the Holocaust in a park that used to be the Jewish cemetery. The park consisted of about twenty-five acres of forested area, with a school built in the center. At the back of the park, near where a handful of teenagers were drinking alcohol and smoking marijuana, we found the only evidence of Jewish life in Opatow: flat on their back, facing skyward, nine concrete slabs embedded with partial Hebrew gravestones arranged in the shape of a menorah. There was no other evidence that the park had been a cemetery, although there was a peculiar broken concrete sculpture that included a Star of David near the park&rsquo;s entrance.</p>
-    <figure class="narrow">
-      <img class="zoom" src="img/opatow.jpg" alt="Concrete slabs with Hebrew gravestone fragments in Opatow" width="336" height="352" loading="lazy">
-      <figcaption>The memorial in Opatow.</figcaption>
-    </figure>
 
     <h3>Arriving in Nowa Slupia</h3>
     <p>We first realized that we were in Nowa Slupia when we passed the town sign. Our first destination was the town&rsquo;s Tourism office. Outside the tourism office, we found a map of the nearby national forest. Since the primary duty of the Nowa Slupia tourism office is to direct visitors to the forest, the operator was a bit taken aback by our questions about the long-lost Jews of Nowa Slupia.</p>
@@ -312,6 +318,7 @@
       <figure><img class="zoom" src="img/map.jpg" alt="Map of the Gmina Nowa Slupia and national forest" width="336" height="364" loading="lazy"><figcaption>Map outside the tourism office.</figcaption></figure>
     </div>
     <p>However, after our translator explained the situation, he immediately sought to help us and called a woman who he said would recall the Jews. She agreed to meet with us. He closed the tourist office and walked us the approximate one-quarter mile to her home located on a dirt road across a creek behind the town center. We soon met Michalina Rybczynska, the oldest woman in the village, and her family.</p>
+    <blockquote><p>We were invited in, served tea and cookies, and enjoyed a Polish hospitality.</p><p class="by">Norman (Dad), <a href="norman.html">writing in July 2003</a></p></blockquote>
     <div class="pair">
       <figure><img class="zoom" src="img/road.jpg" alt="Dirt road to Michalina's home" width="336" height="364" loading="lazy"><figcaption>The road to Michalina&rsquo;s home.</figcaption></figure>
       <figure><img class="zoom" src="img/michalina.jpg" alt="Michalina Rybczynska" width="336" height="364" loading="lazy"><figcaption>Michalina Rybczynska.</figcaption></figure>
@@ -333,15 +340,24 @@
       <figure><img class="zoom" src="img/town-2.jpg" alt="Shops in the town center" width="336" height="364" loading="lazy"><figcaption>Where Jews once worked.</figcaption></figure>
     </div>
     <p>The former Jewish cemetery, our last stop with Michalina, was now a fire station with a field adjacent. There were no gravestones. There was no memorial plaque. There was no evidence that this land was the resting place of anyone.</p>
+    <blockquote><p>According to the tourist official, we were only the second Jews who had ever come to Nowa Slupia searching for their personal history.</p><p class="by">Norman (Dad), <a href="norman.html">writing in July 2003</a></p></blockquote>
     <div class="pair">
       <figure><img class="zoom" src="img/cemetery-1.jpg" alt="Fire station on the site of the former Jewish cemetery" width="336" height="364" loading="lazy"><figcaption>The fire station.</figcaption></figure>
       <figure><img class="zoom" src="img/cemetery-2.jpg" alt="Empty field beside the fire station" width="336" height="364" loading="lazy"><figcaption>The adjacent field.</figcaption></figure>
     </div>
 
+    <h3>Opatow</h3>
+    <p>From Nowa Slupia, we went on to Opatow. Opatow is the closest major town to Nowa Slupia. In Opatow, we found a small, unkept memorial to the Jews of the city who died in the Holocaust in a park that used to be the Jewish cemetery. The park consisted of about twenty-five acres of forested area, with a school built in the center. At the back of the park, near where a handful of teenagers were drinking alcohol and smoking marijuana, we found the only evidence of Jewish life in Opatow: flat on their back, facing skyward, nine concrete slabs embedded with partial Hebrew gravestones arranged in the shape of a menorah. There was no other evidence that the park had been a cemetery, although there was a peculiar broken concrete sculpture that included a Star of David near the park&rsquo;s entrance.</p>
+    <figure class="narrow">
+      <img class="zoom" src="img/opatow.jpg" alt="Concrete slabs with Hebrew gravestone fragments in Opatow" width="336" height="352" loading="lazy">
+      <figcaption>The memorial in Opatow.</figcaption>
+    </figure>
+
     <h3>Leaving</h3>
     <p>We never found out what exactly happened to the Jews of Nowa Slupia. Holocaust records show that Treblinka Concentration Camp took in people from Nowa Slupia at the same time that Michalina indicated the town&rsquo;s Jews disappeared. As a result, we left believing that the majority of Nowa Slupian Jews died in the Holocaust. However, no one in Nowa Slupia could confirm this. It is as if Jews never lived in the town.</p>
     <p class="later"><strong>Added in 2026:</strong> In the video above, Michalina does describe the deportation. Her account and other sources now tell us much more. See <a href="#history">What happened</a>.</p>
     <p>All of us who went to Nowa Slupia left with different impressions. My dad left thinking that he did not have the resolution he had hoped to find. My mom saw it as an adventure that we would always remember. She believes that we need to learn from the past to understand our present. Hans and I were left depressed and questioning why no one ever looked for the Jews of Nowa Slupia after the war.</p>
+    <blockquote><p>How should I view my lineal ancestors&rsquo; neighbors, compatriots, customers, and friends.... enemies?</p><p class="by">Norman (Dad), <a href="norman.html">writing in July 2003</a></p></blockquote>
 
     <h3 id="voices">In our own words</h3>
     <p>Dad, Mom and I recorded these in 2006. My brother Hans, who was 14 on the trip, recorded his in 2026. Listen to hear our stories, or open a transcript to read along. Select a line to play from there. The transcripts were made by software and may contain small errors.</p>
@@ -364,6 +380,7 @@
         </div>
         <details class="script"><summary>Transcript</summary><p><button type="button" data-t="0.0">My lasting impression of Poland is that the anti-Semitism is prevalent.</button> <button type="button" data-t="7.72">And it is remarkable in that the complete lack of any remaining evidence of the presence of Jews</button> <button type="button" data-t="22.62">in either of the two communities where my heritage in particular derives from is astonishing.</button> <button type="button" data-t="35.52">I mean, there simply is not a symbol.</button> <button type="button" data-t="39.92">There's not a sign.</button> <button type="button" data-t="44.92">And they were dominant Jewish communities with more than two-thirds of each of these communities</button> <button type="button" data-t="51.66">being Jewish people until Hitler came and took them away.</button> <button type="button" data-t="57.32">So the fact that there's no memorials,</button> <button type="button" data-t="62.16">the fact that there is, you know,</button> <button type="button" data-t="68.14">memorials to other freedom fighters of the Polish people,</button> <button type="button" data-t="73.9">and the Polish are, you know,</button> <button type="button" data-t="78.64">I think people that, from my readings while I was there and from just interviewing,</button> <button type="button" data-t="85.98">you know, they continue to this day to have a huge element of anti-Semitism.</button> <button type="button" data-t="93.72">So I found that extremely depressing, distressing,</button> <button type="button" data-t="99.88">and instead of kind of strengthening a bond with what would be my heritage of the Polish people,</button> <button type="button" data-t="105.96">I really feel completely alienated from the Polish people</button> <button type="button" data-t="110.16">and it would not be a place I'd ever want to return to.</button> </p></details>
         <audio preload="metadata" src="media/dad.mp3"></audio>
+        <p class="more-link"><a href="norman.html">Read what Dad wrote just after the trip</a></p>
       </div>
       <div class="voice" data-dur="100.0">
         <div class="voice-head">
@@ -450,7 +467,7 @@
     <h2 id="people-h">People</h2>
     <h3>127 Jews of Nowa Slupia, by name</h3>
     <p>This list was put together in December 2026 from marriage extracts, community histories and survivor testimony. It is a beginning. About 1,200 Jews belonged to the community in 1933, and around 2,000 people were held in the ghetto, so most names are still missing.</p>
-    <p>The list includes 14 people with a form of the Fruchtman name. Two of these people could be related to our family. <strong>Bajla Frochtman</strong>, born about 1845 to Dawid and Szandla in Stara Slupia, is close in age to David&rsquo;s father Israel, born in 1843. She could be his sister. <strong>Herschel Frochtmann</strong> is remembered by Fred Baum as a young man who fought the Germans and was shot near the end of the war.</p>
+    <p>The list includes 14 people with a form of the Fruchtman name. Two of these people could be related to our family. <strong>Etla Frochtman</strong>, born about 1837 in Nowa Slupia, was probably a sister of David&rsquo;s father, Israel. Her parents are listed as Herszl and Laia, and his marriage certificate names his as Herscheh and Laja. <strong>Herschel Frochtmann</strong> is remembered by Fred Baum as a young man who fought the Germans and was shot near the end of the war.</p>
     <div class="tools">
       <label for="people-q">Search names, places or sources</label>
       <input id="people-q" type="search" autocomplete="off">
@@ -490,7 +507,7 @@
     <p>Nowa Slupia (&ldquo;New&rdquo; Slupia) is a small town in a rural central Polish valley. About 1,260 people lived there in 2022, and about 8,700 in the wider district. It lies at the border of a Polish National Park, The Gory Swietokrzyskie, and a forested mountain ridge rising to 600 meters (about 2000 feet) that was a center of armed resistance to the Nazis during WWII. According to the 1931 census, approximately 1,000 of the 1,600 residents of Nowa Slupia were Jewish.</p>
 
     <h3>Our family</h3>
-    <p>My family lived in Nowa Slupia for at least 100 years - from the 1800s to the early 1900s. David Fruchtman, my great-grandfather, left in 1913, when he was 44. He eventually settled in Los Angeles, where he had eight children. David would later bring his immediate family, brothers and sister from Nowa Slupia to North America. His mother, Sosia, whom the family in America probably called Shirley, remained in Poland, and he returned to visit her near the end of her life. I went with my parents, Norman and Kathy, and my brother Hans to Nowa Slupia in 2003.</p>
+    <p>My family lived in Nowa Slupia for at least 100 years - from the 1800s to the early 1900s. David Fruchtman, my great-grandfather, left in 1913, when he was 44. He eventually settled in Los Angeles, where he had eight children. His wife, Annie Wotman, was born in Opatow in 1883. David would later bring his immediate family, brothers and sister from Nowa Slupia to North America. His mother, Sosia, whom the family in America probably called Shirley, remained in Poland, and he returned to visit her near the end of her life. I went with my parents, Norman and Kathy, and my brother Hans to Nowa Slupia in 2003.</p>
     <figure>
       <img class="zoom" src="img/family.jpg" alt="The family on the 2003 trip" width="336" height="364" loading="lazy">
       <figcaption>Our family in 2003.</figcaption>
@@ -779,7 +796,7 @@
 {"name": "Alter or Hefter, Mendl", "born": "about 1839", "family": "Parents: Jakob and Bluma. Married Cywia Rajzla Szulinajster, Opatów.", "known": "Married at 21, registered in Opatów in 1860. Place given: Słupia Nowa.", "group": "1800s", "fr": false, "source": "Kielce-Radom SIG Journal 1:4, p. 48, 1860 no. 26", "url": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-1-No-4_Autumn-1997.pdf"},
 {"name": "Rotsztein, Marya Glikla", "born": "about 1843", "family": "Parents: Abram and Szandla Laja. Married Matys Fajnkochen.", "known": "Married at 18, registered in Opatów in 1861. Place given: Słupia Nowa.", "group": "1800s", "fr": false, "source": "Kielce-Radom SIG Journal 1:4, p. 49, 1861 no. 13", "url": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-1-No-4_Autumn-1997.pdf"},
 {"name": "Gutwilen, Herszek", "born": "about 1826", "family": "Parents: Dawid and Ester. Married Sura Zemel, Raków.", "known": "Married at 35, registered in Opatów in 1861. Place given: Słupia Nowa.", "group": "1800s", "fr": false, "source": "Kielce-Radom SIG Journal 1:4, p. 49, 1861 no. 14", "url": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-1-No-4_Autumn-1997.pdf"},
-{"name": "Frochtman, Etla", "born": "about 1837", "family": "Parents: Herszl and Laia. Married Wolf Cwejgman, Raków.", "known": "Married at 24, registered in Opatów in 1861. Place given: Słupia Nowa.", "group": "1800s", "fr": true, "source": "Kielce-Radom SIG Journal 1:4, p. 50, 1861 no. 20", "url": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-1-No-4_Autumn-1997.pdf"},
+{"name": "Frochtman, Etla", "born": "about 1837", "family": "Parents: Herszl and Laia. Married Wolf Cwejgman, Raków.", "known": "Married at 24, registered in Opatów in 1861. Place given: Słupia Nowa. Probably a sister of Israel Frochtman, whose parents were Herscheh and Laja.", "group": "1800s", "fr": true, "source": "Kielce-Radom SIG Journal 1:4, p. 50, 1861 no. 20", "url": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-1-No-4_Autumn-1997.pdf"},
 {"name": "Manes or Blusztein, Leibusz", "born": "about 1842", "family": "Parents: Manes and Ejdla. Married Jenta Frochtman.", "known": "Married at 20, registered in Opatów in 1862. Place given: Wola Milanowski (nearby village).", "group": "1800s", "fr": false, "source": "Kielce-Radom SIG Journal 1:4, p. 51, 1862 no. 4", "url": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-1-No-4_Autumn-1997.pdf"},
 {"name": "Frochtman, Jenta", "born": "about 1839", "family": "Parents: Szmul and Cyrla. Married Leibusz Manes or Blusztein.", "known": "Married at 23, registered in Opatów in 1862. Place given: Baszowice (nearby village).", "group": "1800s", "fr": true, "source": "Kielce-Radom SIG Journal 1:4, p. 51, 1862 no. 4", "url": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-1-No-4_Autumn-1997.pdf"},
 {"name": "Finkielsztein, Abram Jcek", "born": "about 1841", "family": "Parents: Zelman or Zanwel and Marya. Married Zypa Frejdas, Ostrowiec.", "known": "Married at 21, registered in Opatów in 1862. Place given: Słupia Nowa.", "group": "1800s", "fr": false, "source": "Kielce-Radom SIG Journal 1:4, p. 51, 1862 no. 5", "url": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-1-No-4_Autumn-1997.pdf"},
@@ -790,7 +807,7 @@
 {"name": "Blusztein, Hana", "born": "about 1844", "family": "Parents: Manes and Ajdla. Married Szaja Goldgrob.", "known": "Married at 18, registered in Opatów in 1862. Place given: Trzczanka (nearby village).", "group": "1800s", "fr": false, "source": "Kielce-Radom SIG Journal 1:4, p. 52, 1862 no. 51", "url": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-1-No-4_Autumn-1997.pdf"},
 {"name": "Gutwillen, Ester Marja", "born": "about 1843", "family": "Parents: Szlama and Bajla. Married Leib Wolf Szpigiel, Łagów.", "known": "Married at 19, registered in Opatów in 1862. Place given: Słupia Nowa.", "group": "1800s", "fr": false, "source": "Kielce-Radom SIG Journal 1:4, p. 52, 1862 no. 53", "url": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-1-No-4_Autumn-1997.pdf"},
 {"name": "Frochtman, Bajla", "born": "about 1845", "family": "Parents: Dawid and Szandla. Married Jankel Jck Nisker.", "known": "Married at 17, registered in Opatów in 1862. Place given: Stara Słupia, the neighboring village.", "group": "1800s", "fr": true, "source": "Kielce-Radom SIG Journal 1:4, p. 52, 1862 no. 56", "url": "https://jri-poland.org/wp-content/uploads/2022/05/Kielce-Radom-Journal_Vol-1-No-4_Autumn-1997.pdf"},
-{"name": "Frochtman, Israel", "born": "1843", "family": "Married Sosia Mandel, Opatów, 6 July 1864. Father of David.", "known": "Born in Nowa Słupia.", "group": "1800s", "fr": true, "source": "Family documents, marriage certificate, Kielce", "url": ""},
+{"name": "Frochtman, Israel", "born": "1843", "family": "Parents: Herscheh and Laja. Married Sosia Mandel, Opatów, 6 July 1864. Father of David.", "known": "Born in Nowa Słupia.", "group": "1800s", "fr": true, "source": "Family documents, marriage certificate, Kielce", "url": ""},
 {"name": "Frochtman, Sosia, born Mandel", "born": "1845", "family": "Parents: Majer and Prywa Mandel of Łagów. Mother of David.", "known": "Married into Nowa Słupia in 1864. Stayed in Poland after David left.", "group": "1800s", "fr": true, "source": "Family documents, marriage certificate, Kielce", "url": ""},
 {"name": "Fruchtman, David", "born": "26 January 1869", "family": "Parents: Israel and Sosia Frochtman.", "known": "Born in Nowa Słupia. Reached Ellis Island on 20 December 1913 and settled in Los Angeles.", "group": "1800s", "fr": true, "source": "Family documents, birth certificate; ship manifest", "url": ""},
 {"name": "Fruchtman, Hershel Harry", "born": "23 May 1895", "family": "", "known": "Born in Nowa Słupia; children born in New York. Died 1962. From a family tree posted by users, not checked against a record.", "group": "1800s", "fr": true, "source": "Geni", "url": "https://www.geni.com/people/Hershel-Fruchtman/6000000028208199116"},

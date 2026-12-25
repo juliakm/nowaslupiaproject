@@ -6,3 +6,5 @@ research/video/*.wav
 research/audio/*-original.*
 research/audio/*-raw.json
 research/hans-*
+research/private/
+research/*.log

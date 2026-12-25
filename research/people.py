@@ -82,7 +82,9 @@ for y,n,src,pg,*pp in M:
         rows.append(dict(name=f"{sn}, {gn}",born=f"about {y-int(age)}",family=f"Parents: {' and '.join(x for x in (fa,mo) if x)}. Married {sp}.",
           known=f"Married at {age}, registered in Opatów in {y}. Place given: {place}.",group="1800s",fr=isfr(sn),src=src,ref=f"p. {pg}, {y} no. {n}"))
 def P(name,born,family,known,group,src,ref="",fr=False): rows.append(dict(name=name,born=born,family=family,known=known,group=group,fr=fr,src=src,ref=ref))
-P("Frochtman, Israel","1843","Married Sosia Mandel, Opatów, 6 July 1864. Father of David.","Born in Nowa Słupia.","1800s","FAM","marriage certificate, Kielce",True)
+for r in rows:
+    if r["name"]=="Frochtman, Etla" and "Herszl and Laia" in r["family"]: r["known"]+=" Probably a sister of Israel Frochtman, whose parents were Herscheh and Laja."
+P("Frochtman, Israel","1843","Parents: Herscheh and Laja. Married Sosia Mandel, Opatów, 6 July 1864. Father of David.","Born in Nowa Słupia.","1800s","FAM","marriage certificate, Kielce",True)
 P("Frochtman, Sosia, born Mandel","1845","Parents: Majer and Prywa Mandel of Łagów. Mother of David.","Married into Nowa Słupia in 1864. Stayed in Poland after David left.","1800s","FAM","marriage certificate, Kielce",True)
 P("Fruchtman, David","26 January 1869","Parents: Israel and Sosia Frochtman.","Born in Nowa Słupia. Reached Ellis Island on 20 December 1913 and settled in Los Angeles.","1800s","FAM","birth certificate; ship manifest",True)
 P("Fruchtman, Hershel Harry","23 May 1895","","Born in Nowa Słupia; children born in New York. Died 1962. From a family tree posted by users, not checked against a record.","1800s","GENI","",True)
